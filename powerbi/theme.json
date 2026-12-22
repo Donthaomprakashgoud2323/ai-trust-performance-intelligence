@@ -1,0 +1,13 @@
+{
+  "name": "AI Trust Clean Theme",
+  "dataColors": [
+    "#2563EB",
+    "#0F766E",
+    "#D97706",
+    "#7C3AED",
+    "#DC2626"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#2563EB"
+}
