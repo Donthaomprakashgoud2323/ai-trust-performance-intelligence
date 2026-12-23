@@ -1,98 +1,78 @@
 # Power BI Dashboard Build Guide
 
-## 1. Load the data
+## 1. Connect to the dataset
 
 1. Open Power BI Desktop.
-2. Select **Get data → Text/CSV**.
-3. Import `data/AI_Interactions_500_Simulated.csv`.
-4. Rename the table to `AI_Interactions`.
-5. In Power Query, set:
-   - `interaction_id`, `product`, `model`, `use_case`, `prompt_category`, `feedback_sentiment`: Text
-   - `date`: Date
-   - `response_time_sec`: Decimal number
-   - `accuracy_score`, `user_rating`, `prompt_tokens`, `response_tokens`: Whole number
-   - `hallucination_flag`, `helpful_flag`: Whole number if stored as 0/1, otherwise True/False
+2. Select **Home > Transform data > New Source > Blank Query**.
+3. Open **Advanced Editor**.
+4. Paste the complete code from [power-query.m](power-query.m).
+5. Select **Done**. Rename the query/table to `AI_Interactions`.
 6. Select **Close & Apply**.
 
-## 2. Create core measures
+The query reads the CSV from this repository's public raw URL. If you prefer a local copy, replace the Web.Contents source with File.Contents and your local CSV path.
 
-Create these measures from Modeling → New measure. If the CSV flags are 0/1, use the numeric measures below.
+## 2. Confirm data types
 
-```DAX
-Total Interactions = COUNTROWS(AI_Interactions)
+- Text: interaction_id, product, model, use_case, prompt_category, feedback_sentiment
+- Date: date
+- Decimal: response_time_sec
+- Whole number: accuracy_score, hallucination_flag, helpful_flag, user_rating, prompt_tokens, response_tokens
 
-Average Accuracy = AVERAGE(AI_Interactions[accuracy_score])
+Both flag columns are numeric 0/1, not Boolean.
 
-Hallucination Count = SUM(AI_Interactions[hallucination_flag])
+## 3. Add measures
 
-Hallucination Rate =
-DIVIDE([Hallucination Count], [Total Interactions], 0)
+Open [measures.dax](measures.dax). Create each measure using **Modeling > New measure**. The table name must be `AI_Interactions`.
 
-Helpful Count = SUM(AI_Interactions[helpful_flag])
+Format:
+- Hallucination Rate, Helpful Rate, Negative Feedback Rate and Positive Feedback Rate: Percentage, 1 decimal place.
+- Average Accuracy: Decimal number, 1 decimal place.
+- Average Response Time (sec): Decimal number, 2 decimal places.
+- Average User Rating: Decimal number, 2 decimal places.
+- Count measures: Whole number.
 
-Helpful Rate =
-DIVIDE([Helpful Count], [Total Interactions], 0)
-
-Average Response Time (sec) =
-AVERAGE(AI_Interactions[response_time_sec])
-
-Average User Rating =
-AVERAGE(AI_Interactions[user_rating])
-
-Negative Feedback Count =
-CALCULATE(
-    [Total Interactions],
-    AI_Interactions[feedback_sentiment] = "Negative"
-)
-
-Negative Feedback Rate =
-DIVIDE([Negative Feedback Count], [Total Interactions], 0)
-```
-
-Format Hallucination Rate, Helpful Rate and Negative Feedback Rate as Percentage. Do not multiply by 100 if using Percentage formatting.
-
-If the flag columns are Boolean, replace SUM with COUNTROWS + CALCULATE using the flag = TRUE() filter.
-
-## 3. Build report pages
+## 4. Build four report pages
 
 ### Page 1: Executive Overview
 - KPI cards: Total Interactions, Average Accuracy, Hallucination Rate, Helpful Rate, Average Response Time, Average User Rating.
-- Line chart: interactions by date.
-- Bar chart: average accuracy by model.
-- Bar chart: hallucination rate by use case.
-- Slicers: date, model, use case and product.
+- Line chart: date (month) vs Total Interactions.
+- Bar chart: Average Accuracy by model.
+- Bar chart: Hallucination Rate by use_case.
+- Slicers: date, product, model and use_case.
 
 ### Page 2: Model Comparison
-- Matrix: model, interactions, accuracy, hallucination rate, helpful rate, average rating and latency.
-- Clustered bar chart: accuracy and helpful rate by model.
-- Scatter chart: average accuracy vs average rating by model.
-- Add a note that this is simulated data.
+- Matrix: model, Total Interactions, Average Accuracy, Hallucination Rate, Helpful Rate, Average User Rating and Average Response Time.
+- Scatter chart: Average Accuracy (X) vs Average User Rating (Y), model as details.
+- Add a note that all data is synthetic.
 
 ### Page 3: User Experience
-- Donut chart: feedback sentiment.
-- Bar chart: average rating by use case.
-- Bar chart: helpful rate by use case.
-- Table: interaction ID, use case, model, rating, sentiment and response time.
+- Donut chart: feedback_sentiment by interaction count.
+- Bar chart: Average User Rating by use_case.
+- Bar chart: Helpful Rate by use_case.
+- Table: interaction_id, use_case, model, user_rating, feedback_sentiment and response_time_sec.
 
 ### Page 4: Quality Review
-- Table of hallucination-flagged records.
-- Slicers for model, use case and prompt category.
-- Bar chart: hallucination rate by prompt category.
-- Include a field for reviewer notes in a future production version.
+- Table filtered to hallucination_flag = 1 OR accuracy_score < 60.
+- Slicers: model, use_case and prompt_category.
+- Bar chart: Hallucination Rate by prompt_category.
+- Add a reviewer-notes field only in a future real-data workflow.
 
-## 4. Design rules
+## 5. Apply the theme and finish
 
-- Keep a consistent layout and readable labels.
-- Use the same percentage format across all percentage measures.
-- Add descriptive titles and units.
-- Avoid overcrowding the page with visuals.
-- Add a visible disclaimer: "Synthetic portfolio data. Not production AI performance."
+1. Select **View > Browse for themes** and import [theme.json](theme.json).
+2. Use clear page titles, consistent number formats and readable labels.
+3. Add this disclaimer visibly: **Synthetic portfolio data. Not production AI performance.**
+4. Avoid 3D charts and crowded visuals.
 
-## 5. Validation checklist
+## 6. Validate before publishing
 
-- Confirm the row count is 500.
-- Confirm interaction_id is unique.
-- Check that ratings are between 1 and 5.
-- Check accuracy scores are between 0 and 100.
-- Check flags contain only valid 0/1 or Boolean values.
-- Reconcile dashboard totals against SQL results.
+- Total row count must be 500.
+- interaction_id must be unique.
+- accuracy_score must be between 0 and 100.
+- user_rating must be between 1 and 5.
+- Both flags must contain only 0 or 1.
+- Reconcile dashboard totals against the SQL KPI query.
+
+## Important
+
+The Power Query source uses a public GitHub raw URL. Anyone with access to the report can refresh from that source. Do not use this pattern for private or sensitive datasets.
