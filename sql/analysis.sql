@@ -18,6 +18,16 @@ CREATE TABLE IF NOT EXISTS ai_interactions (
     response_tokens INTEGER
 );
 
+-- If you already created the OLD version of this table, run this one-time
+-- migration before running the queries below. Do NOT run it on a fresh table.
+-- ALTER TABLE ai_interactions RENAME COLUMN interaction_date TO date;
+-- ALTER TABLE ai_interactions
+--   ALTER COLUMN hallucination_flag TYPE INTEGER
+--   USING CASE WHEN hallucination_flag THEN 1 ELSE 0 END;
+-- ALTER TABLE ai_interactions
+--   ALTER COLUMN helpful_flag TYPE INTEGER
+--   USING CASE WHEN helpful_flag THEN 1 ELSE 0 END;
+
 -- Import data/AI_Interactions_500_Simulated.csv into this table.
 -- In pgAdmin: right-click table > Import/Export Data > Import > CSV,
 -- enable Header, choose comma delimiter, and map columns in CSV order.
