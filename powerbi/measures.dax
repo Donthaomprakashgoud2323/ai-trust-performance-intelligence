@@ -1,19 +1,69 @@
-Total Interactions = COUNTROWS(AI_Interactions)
+// Create these measures in a table named AI_Interactions.
 
-Average Accuracy = AVERAGE(AI_Interactions[accuracy_score])
+Total Interactions =
+COUNTROWS(AI_Interactions)
 
-Hallucination Count = SUM(AI_Interactions[hallucination_flag])
+Average Accuracy =
+AVERAGE(AI_Interactions[accuracy_score])
 
-Hallucination Rate = DIVIDE([Hallucination Count], [Total Interactions], 0)
+Hallucination Count =
+CALCULATE(
+    [Total Interactions],
+    AI_Interactions[hallucination_flag] = 1
+)
 
-Helpful Count = SUM(AI_Interactions[helpful_flag])
+Hallucination Rate =
+DIVIDE([Hallucination Count], [Total Interactions], 0)
 
-Helpful Rate = DIVIDE([Helpful Count], [Total Interactions], 0)
+Helpful Count =
+CALCULATE(
+    [Total Interactions],
+    AI_Interactions[helpful_flag] = 1
+)
 
-Average Response Time (sec) = AVERAGE(AI_Interactions[response_time_sec])
+Helpful Rate =
+DIVIDE([Helpful Count], [Total Interactions], 0)
 
-Average User Rating = AVERAGE(AI_Interactions[user_rating])
+Average Response Time (sec) =
+AVERAGE(AI_Interactions[response_time_sec])
 
-Negative Feedback Count = CALCULATE([Total Interactions], AI_Interactions[feedback_sentiment] = "Negative")
+Average User Rating =
+AVERAGE(AI_Interactions[user_rating])
 
-Negative Feedback Rate = DIVIDE([Negative Feedback Count], [Total Interactions], 0)
+Negative Feedback Count =
+CALCULATE(
+    [Total Interactions],
+    AI_Interactions[feedback_sentiment] = "Negative"
+)
+
+Negative Feedback Rate =
+DIVIDE([Negative Feedback Count], [Total Interactions], 0)
+
+Positive Feedback Rate =
+DIVIDE(
+    CALCULATE([Total Interactions], AI_Interactions[feedback_sentiment] = "Positive"),
+    [Total Interactions],
+    0
+)
+
+Low Accuracy Count =
+CALCULATE(
+    [Total Interactions],
+    AI_Interactions[accuracy_score] < 60
+)
+
+Review Queue Count =
+CALCULATE(
+    [Total Interactions],
+    FILTER(
+        AI_Interactions,
+        AI_Interactions[hallucination_flag] = 1
+            || AI_Interactions[accuracy_score] < 60
+    )
+)
+
+Average Prompt Tokens =
+AVERAGE(AI_Interactions[prompt_tokens])
+
+Average Response Tokens =
+AVERAGE(AI_Interactions[response_tokens])
