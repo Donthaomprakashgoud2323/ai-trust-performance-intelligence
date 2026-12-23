@@ -1,21 +1,11 @@
 let
-    // Update this path to the location of the CSV file on your computer.
-    CsvFilePath = "C:\\YOUR_PROJECT_FOLDER\\data\\AI_Interactions_500_Simulated.csv",
-
+    // Public repository CSV source. Refresh downloads the latest committed dataset.
+    CsvUrl = "https://raw.githubusercontent.com/Donthaomprakashgoud2323/ai-trust-performance-intelligence/main/data/AI_Interactions_500_Simulated.csv",
     Source = Csv.Document(
-        File.Contents(CsvFilePath),
-        [
-            Delimiter = ",",
-            Encoding = 65001,
-            QuoteStyle = QuoteStyle.Csv
-        ]
+        Web.Contents(CsvUrl),
+        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
     ),
-
-    PromotedHeaders = Table.PromoteHeaders(
-        Source,
-        [PromoteAllScalars = true]
-    ),
-
+    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
     TypedColumns = Table.TransformColumnTypes(
         PromotedHeaders,
         {
@@ -35,6 +25,15 @@ let
             {"response_tokens", Int64.Type}
         },
         "en-US"
+    ),
+    ValidatedColumns = Table.SelectColumns(
+        TypedColumns,
+        {
+            "interaction_id", "date", "product", "model", "use_case",
+            "prompt_category", "response_time_sec", "accuracy_score",
+            "hallucination_flag", "helpful_flag", "user_rating",
+            "feedback_sentiment", "prompt_tokens", "response_tokens"
+        }
     )
 in
-    TypedColumns
+    ValidatedColumns
