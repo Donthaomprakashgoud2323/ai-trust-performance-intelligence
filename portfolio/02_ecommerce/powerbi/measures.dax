@@ -1,0 +1,7 @@
+Sessions = DISTINCTCOUNT(ecommerce_sessions[session_id])
+Orders = SUM(ecommerce_sessions[purchased])
+Conversion Rate = DIVIDE([Orders], [Sessions])
+Revenue = SUM(ecommerce_sessions[revenue_usd])
+Average Order Value = DIVIDE([Revenue], [Orders])
+Add To Cart Rate = DIVIDE(SUM(ecommerce_sessions[added_to_cart]), [Sessions])
+Revenue Per Session = DIVIDE([Revenue], [Sessions])
