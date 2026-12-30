@@ -47,3 +47,8 @@ Product analytics, KPI definition, data quality checks, Excel, SQL, Power BI, AI
 
 ## Data and evaluation disclaimer
 Every record is synthetic. Accuracy, helpfulness, sentiment and hallucination labels are simulated examples, not validated judgments about real model outputs or real users. Do not claim production impact or a real model benchmark. In a real product, use a representative human-reviewed gold evaluation set, clear annotation guidelines, severity levels and ongoing monitoring.
+
+
+## Additional portfolio case studies
+
+See the [AI Product Analyst portfolio](portfolio/README.md) for three case studies covering AI trust metrics, e-commerce conversion analytics, and user behaviour/A/B testing. The portfolio includes Python analysis scripts, PostgreSQL queries, KPI definitions and Power BI measure examples. Its supplementary datasets are supplied separately in the portfolio ZIP and must be copied into each project's `data/` folder before running the scripts.
