@@ -1,28 +1,25 @@
 # 2. E-commerce Product Analytics
 
-**Business question:** Where do sessions convert, and which acquisition channels and devices contribute most to orders and revenue?
+**Business question:** Where do sessions convert, and which acquisition channels and devices contribute to orders and revenue?
 
-**Dataset:** 6,000 synthetic sessions. Put `ecommerce_sessions.csv` in this folder's `data/` directory.
+**Dataset:** 1,000 simulated website sessions in `data/ecommerce_sessions.csv`.
 
-**KPIs:** sessions, unique users, add-to-cart rate, purchase conversion rate, revenue, average order value and revenue per session.
+## KPIs
+- Sessions and orders
+- Purchase conversion rate = orders / sessions
+- Add-to-cart rate = sessions with cart / sessions
+- Revenue and average order value
+- Revenue per session
 
-## Power BI pages
-1. Funnel KPI cards and channel conversion.
-2. Revenue by product category and acquisition channel.
-3. Device comparison and session engagement.
+## Files
+- `sql/analysis.sql`: PostgreSQL queries.
+- `powerbi/measures.dax`: Power BI measures.
+- `powerbi/dashboard-guide.md`: beginner dashboard steps.
 
-## DAX examples
-```DAX
-Sessions = DISTINCTCOUNT(ecommerce_sessions[session_id])
-Purchases = SUM(ecommerce_sessions[purchased])
-Conversion Rate = DIVIDE([Purchases], [Sessions])
-Revenue = SUM(ecommerce_sessions[revenue_usd])
-AOV = DIVIDE([Revenue], [Purchases])
-Add To Cart Rate = DIVIDE(SUM(ecommerce_sessions[added_to_cart]), [Sessions])
-Revenue Per Session = DIVIDE([Revenue], [Sessions])
-```
+## Analysis questions
+1. Which channel has the highest conversion rate?
+2. Which device has the highest order count?
+3. Which product category generates the most revenue?
+4. Is the channel with the most sessions also the channel with the best conversion?
 
-## Decision framing
-Compare channel conversion with revenue per session and sample size. Do not shift acquisition spend based on conversion rate alone. Check device-specific friction before recommending UX changes.
-
-All session data is simulated and should not be presented as real business performance.
+All records are simulated. Do not present these figures as real business results.
