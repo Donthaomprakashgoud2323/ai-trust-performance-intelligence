@@ -1,54 +1,29 @@
 # AI Trust & Performance Intelligence Platform
 
-A portfolio project that demonstrates how an AI product team can monitor answer quality, reliability, speed and user experience. It uses 500 **synthetic** AI interaction records and combines Excel, SQL, Power BI and product analysis.
+A beginner-friendly AI product analytics portfolio built with **Excel, SQL and Power BI**. The repository contains three case studies using simulated data.
 
-## Business problem
-AI teams need to understand whether responses are accurate, trustworthy, useful and fast. A single metric is not enough. This project builds a KPI monitoring prototype and converts the analysis into product recommendations.
+## Portfolio projects
+1. [AI Trust & Performance](portfolio/01_ai_trust/README.md): AI response quality, hallucination labels, satisfaction, latency and cost.
+2. [E-commerce Product Analytics](portfolio/02_ecommerce/README.md): customer sessions, conversion, revenue, channels and devices.
+3. [User Behaviour & Product Growth](portfolio/03_user_behavior/README.md): feature adoption, engagement and an illustrative A/B test.
 
-## What is included
-- `data/AI_Interactions_500_Simulated.csv`: 500 synthetic interaction records.
-- `sql/analysis.sql`: PostgreSQL table and starter analysis queries.
-- `sql/advanced_analysis.sql`: model, use-case, sentiment, prompt-category and review-queue queries.
-- `powerbi/measures.dax`: reusable KPI measures.
-- `powerbi/report-layout.md`: report layout.
-- `powerbi/dashboard-build-guide.md`: step-by-step Power BI build instructions.
-- `powerbi/power-query.m`: Power Query starter.
-- `docs/data-dictionary.md`: field definitions.
-- `docs/project-brief.md`: problem, objective and limitations.
-- `docs/analysis-playbook.md`: end-to-end analysis workflow.
-- `docs/excel-analysis-guide.md`: beginner Excel walkthrough.
-- `docs/insights-and-recommendations.md`: measured findings and product actions.
-- `docs/interview-preparation.md`: project explanation and interview Q&A.
-- `docs/interview-notes.md`: short interview talking points.
+## Data files
+- [500 AI interactions](data/AI_Interactions_500_Simulated.csv)
+- [1,000 e-commerce sessions](portfolio/02_ecommerce/data/ecommerce_sessions.csv)
+- [1,500 product events](portfolio/03_user_behavior/data/product_events.csv)
 
-## Key results from the synthetic dataset
-| KPI | Result |
-|---|---:|
-| Interactions | 500 |
-| Average accuracy score | 77.65 / 100 |
-| Hallucination-labelled rate | 9.0% |
-| Average response time | 4.01 seconds |
-| Helpful-labelled rate | 35.2% |
-| Average user rating | 2.89 / 5 |
-| Negative feedback share | 42.8% |
+## Tools demonstrated
+- **Excel:** data checks, filters, PivotTables and charts.
+- **SQL:** SELECT, WHERE, GROUP BY, JOIN, CASE and CTE.
+- **Power BI:** Power Query, DAX measures, KPI cards, charts and slicers.
+- **Product analytics:** conversion, engagement, satisfaction, quality, latency, cost and experiment interpretation.
 
-These results are calculated from the sample CSV and are not real production AI performance.
+## Start here
+1. Open the project README.
+2. Download its CSV dataset.
+3. Follow the SQL queries in the project's `sql/` folder.
+4. Follow the Power BI dashboard guide and create the report in Power BI Desktop.
+5. Write down the actual results you calculate and the product recommendation they support.
 
-## Quick start
-1. Download or clone this repository.
-2. Import the CSV into Excel or Power BI.
-3. Follow `docs/excel-analysis-guide.md` for Excel checks and PivotTables.
-4. Follow `sql/analysis.sql` and `sql/advanced_analysis.sql` after loading the data into PostgreSQL.
-5. Follow `powerbi/dashboard-build-guide.md` to build the report pages and measures.
-6. Use `docs/interview-preparation.md` to practise explaining the business problem, metrics, findings, recommendations and limitations.
-
-## Skills demonstrated
-Product analytics, KPI definition, data quality checks, Excel, SQL, Power BI, AI quality concepts, stakeholder communication and product recommendations.
-
-## Data and evaluation disclaimer
-Every record is synthetic. Accuracy, helpfulness, sentiment and hallucination labels are simulated examples, not validated judgments about real model outputs or real users. Do not claim production impact or a real model benchmark. In a real product, use a representative human-reviewed gold evaluation set, clear annotation guidelines, severity levels and ongoing monitoring.
-
-
-## Additional portfolio case studies
-
-See the [AI Product Analyst portfolio](portfolio/README.md) for three case studies covering AI trust metrics, e-commerce conversion analytics, and user behaviour/A/B testing. The portfolio includes Python analysis scripts, PostgreSQL queries, KPI definitions and Power BI measure examples. Its supplementary datasets are supplied separately in the portfolio ZIP and must be copied into each project's `data/` folder before running the scripts.
+## Data disclaimer
+All three datasets are simulated for learning and portfolio demonstration. They are not real customer, employee or production AI records. Do not describe the results as real company impact. The repository contains Power BI measures and dashboard instructions, not finished `.pbix` files.
