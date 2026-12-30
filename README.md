@@ -2,6 +2,19 @@
 
 A beginner-friendly AI product analytics portfolio built with **Excel, SQL and Power BI**. The repository contains three case studies using simulated data.
 
+## Dashboard previews
+
+### AI Trust & Performance
+![AI Trust dashboard concept](portfolio/01_ai_trust/images/ai-trust-dashboard.svg)
+
+### E-commerce Product Analytics
+![E-commerce dashboard concept](portfolio/02_ecommerce/images/ecommerce-dashboard.svg)
+
+### User Behaviour & Product Growth
+![User behaviour dashboard concept](portfolio/03_user_behavior/images/user-behaviour-dashboard.svg)
+
+> These are illustrative dashboard design previews, not screenshots from Power BI. KPI values shown in the previews are placeholders and are not calculated project findings. Build the actual reports in Power BI Desktop using the supplied CSV files before presenting them as completed dashboards.
+
 ## Portfolio projects
 1. [AI Trust & Performance](portfolio/01_ai_trust/README.md): AI response quality, hallucination labels, satisfaction, latency and cost.
 2. [E-commerce Product Analytics](portfolio/02_ecommerce/README.md): customer sessions, conversion, revenue, channels and devices.
