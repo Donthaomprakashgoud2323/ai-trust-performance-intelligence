@@ -2,28 +2,22 @@
 
 **Business question:** Which product features are used, how engaged are users, and does a product change improve a key action?
 
-**Dataset:** 8,000 synthetic product events. Put `product_events.csv` in this folder's `data/` directory.
+**Dataset:** 1,500 simulated product events in `data/product_events.csv`.
 
-**KPIs:** active users, events per user, feature usage share, average session minutes and key-action completion rate.
+## KPIs
+- Total events and unique users
+- Active users in the sample
+- Events per user
+- Feature usage share
+- Average session minutes
+- Key-action completion rate
 
-**Data limitation:** this event-level sample does not contain a complete daily user history. Do not claim true 7-day/30-day retention or churn from it.
+## A/B testing
+Compare the Control and Treatment key-action rates. Report group sample sizes, absolute percentage-point lift and a two-proportion significance test using a calculator or an approved statistics tool. Do not claim a treatment works based on a higher rate alone.
 
-## A/B test
-Compare key-action completion between assigned variants. Report absolute lift, relative lift, p-value and sample sizes. The included experiment is simulated, not a production experiment.
+## Files
+- `sql/analysis.sql`: PostgreSQL queries.
+- `powerbi/measures.dax`: Power BI measures.
+- `powerbi/dashboard-guide.md`: beginner dashboard steps.
 
-## Power BI pages
-1. Engagement overview.
-2. Feature adoption by plan.
-3. Experiment results by variant.
-
-## DAX examples
-```DAX
-Active Users = CALCULATE(DISTINCTCOUNT(product_events[user_id]), product_events[active_day_flag] = 1)
-Total Users = DISTINCTCOUNT(product_events[user_id])
-Events = COUNTROWS(product_events)
-Events Per User = DIVIDE([Events], [Total Users])
-Key Action Rate = AVERAGE(product_events[key_action_completed])
-Avg Session Minutes = AVERAGE(product_events[session_minutes])
-```
-
-Only ship a variant when the effect is practically meaningful, statistically credible and does not harm guardrail metrics. Check sample-ratio balance, experiment duration and segment differences.
+This sample does not contain complete daily user histories, so reliable 7-day/30-day retention and churn cannot be calculated. All data is simulated.
