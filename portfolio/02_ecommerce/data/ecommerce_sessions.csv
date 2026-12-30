@@ -1,0 +1,1001 @@
+session_id,user_id,event_date,acquisition_channel,device,product_category,page_views,session_duration_sec,added_to_cart,purchased,revenue_usd
+50001,1000,2026-02-01,Organic Search,Mobile,Electronics,1,30,1,1,19
+50002,1013,2026-02-02,Email,Mobile,Beauty,8,53,0,0,0
+50003,1026,2026-02-03,Social,Mobile,Home,6,76,0,0,0
+50004,1039,2026-02-04,Paid Ads,Mobile,Fashion,4,99,0,0,0
+50005,1052,2026-02-05,Direct,Mobile,Electronics,2,122,0,0,0
+50006,1065,2026-02-06,Organic Search,Mobile,Beauty,9,145,1,0,0
+50007,1078,2026-02-07,Email,Mobile,Home,7,168,0,0,0
+50008,1091,2026-02-08,Social,Mobile,Fashion,5,191,1,0,0
+50009,1104,2026-02-09,Paid Ads,Mobile,Electronics,3,214,0,0,0
+50010,1117,2026-02-10,Direct,Desktop,Beauty,1,237,0,0,0
+50011,1130,2026-02-11,Organic Search,Desktop,Home,8,260,1,0,0
+50012,1143,2026-02-12,Email,Desktop,Fashion,6,283,0,0,0
+50013,1156,2026-02-13,Social,Desktop,Electronics,4,306,0,0,0
+50014,1169,2026-02-14,Email,Desktop,Beauty,2,329,0,0,0
+50015,1182,2026-02-15,Social,Desktop,Home,9,352,1,0,0
+50016,1195,2026-02-16,Paid Ads,Desktop,Fashion,7,375,1,1,24.5
+50017,1208,2026-02-17,Direct,Desktop,Electronics,5,398,0,0,0
+50018,1221,2026-02-18,Organic Search,Desktop,Home,3,421,0,0,0
+50019,1234,2026-02-19,Email,Tablet,Fashion,1,44,0,0,0
+50020,1247,2026-02-20,Social,Tablet,Electronics,8,67,0,0,0
+50021,1260,2026-02-21,Paid Ads,Tablet,Beauty,6,90,1,0,0
+50022,1273,2026-02-22,Direct,Tablet,Home,4,113,1,1,138
+50023,1286,2026-02-23,Organic Search,Tablet,Fashion,2,136,0,0,0
+50024,1299,2026-02-24,Email,Tablet,Electronics,9,159,0,0,0
+50025,1312,2026-02-25,Social,Tablet,Beauty,7,182,0,0,0
+50026,1325,2026-02-26,Paid Ads,Tablet,Home,5,205,1,0,0
+50027,1338,2026-02-27,Social,Tablet,Fashion,3,228,0,0,0
+50028,1351,2026-02-28,Paid Ads,Mobile,Electronics,1,251,0,0,0
+50029,1364,2026-02-01,Direct,Mobile,Beauty,8,274,1,0,0
+50030,1377,2026-02-02,Organic Search,Mobile,Home,6,297,0,0,0
+50031,1390,2026-02-03,Email,Mobile,Fashion,4,320,1,1,30
+50032,1403,2026-02-04,Social,Mobile,Electronics,2,343,0,0,0
+50033,1416,2026-02-05,Paid Ads,Mobile,Beauty,9,366,0,0,0
+50034,1429,2026-02-06,Direct,Mobile,Home,7,389,0,0,0
+50035,1442,2026-02-07,Organic Search,Mobile,Electronics,5,412,0,0,0
+50036,1005,2026-02-08,Email,Mobile,Beauty,3,35,1,0,0
+50037,1018,2026-02-09,Social,Desktop,Home,1,58,0,0,0
+50038,1031,2026-02-10,Paid Ads,Desktop,Fashion,8,81,0,0,0
+50039,1044,2026-02-11,Direct,Desktop,Electronics,6,104,0,0,0
+50040,1057,2026-02-12,Paid Ads,Desktop,Beauty,4,127,0,0,0
+50041,1070,2026-02-13,Direct,Desktop,Home,2,150,1,0,0
+50042,1083,2026-02-14,Organic Search,Desktop,Fashion,9,173,0,0,0
+50043,1096,2026-02-15,Email,Desktop,Electronics,7,196,1,1,257
+50044,1109,2026-02-16,Social,Desktop,Beauty,5,219,0,0,0
+50045,1122,2026-02-17,Paid Ads,Desktop,Home,3,242,0,0,0
+50046,1135,2026-02-18,Direct,Tablet,Fashion,1,265,1,1,35.5
+50047,1148,2026-02-19,Organic Search,Tablet,Electronics,8,288,0,0,0
+50048,1161,2026-02-20,Email,Tablet,Beauty,6,311,0,0,0
+50049,1174,2026-02-21,Social,Tablet,Home,4,334,0,0,0
+50050,1187,2026-02-22,Paid Ads,Tablet,Fashion,2,357,1,0,0
+50051,1200,2026-02-23,Direct,Tablet,Electronics,9,380,1,0,0
+50052,1213,2026-02-24,Organic Search,Tablet,Home,7,403,0,0,0
+50053,1226,2026-02-25,Direct,Tablet,Fashion,5,426,0,0,0
+50054,1239,2026-02-26,Organic Search,Tablet,Electronics,3,49,0,0,0
+50055,1252,2026-02-27,Email,Mobile,Beauty,1,72,0,0,0
+50056,1265,2026-02-28,Social,Mobile,Home,8,95,1,0,0
+50057,1278,2026-02-01,Paid Ads,Mobile,Fashion,6,118,1,0,0
+50058,1291,2026-02-02,Direct,Mobile,Electronics,4,141,0,0,0
+50059,1304,2026-02-03,Organic Search,Mobile,Beauty,2,164,0,0,0
+50060,1317,2026-02-04,Email,Mobile,Home,9,187,0,0,0
+50061,1330,2026-02-05,Social,Mobile,Fashion,7,210,1,1,41
+50062,1343,2026-02-06,Paid Ads,Mobile,Electronics,5,233,0,0,0
+50063,1356,2026-02-07,Direct,Mobile,Beauty,3,256,0,0,0
+50064,1369,2026-02-08,Organic Search,Desktop,Home,1,279,1,1,96
+50065,1382,2026-02-09,Email,Desktop,Fashion,8,302,0,0,0
+50066,1395,2026-02-10,Organic Search,Desktop,Electronics,6,325,1,0,0
+50067,1408,2026-02-11,Email,Desktop,Beauty,4,348,0,0,0
+50068,1421,2026-02-12,Social,Desktop,Home,2,371,0,0,0
+50069,1434,2026-02-13,Paid Ads,Desktop,Electronics,9,394,0,0,0
+50070,1447,2026-02-14,Direct,Desktop,Beauty,7,417,0,0,0
+50071,1010,2026-02-15,Organic Search,Desktop,Home,5,40,1,0,0
+50072,1023,2026-02-16,Email,Desktop,Fashion,3,63,0,0,0
+50073,1036,2026-02-17,Social,Tablet,Electronics,1,86,0,0,0
+50074,1049,2026-02-18,Paid Ads,Tablet,Beauty,8,109,0,0,0
+50075,1062,2026-02-19,Direct,Tablet,Home,6,132,0,0,0
+50076,1075,2026-02-20,Organic Search,Tablet,Fashion,4,155,1,1,46.5
+50077,1088,2026-02-21,Email,Tablet,Electronics,2,178,0,0,0
+50078,1101,2026-02-22,Social,Tablet,Beauty,9,201,1,0,0
+50079,1114,2026-02-23,Email,Tablet,Home,7,224,0,0,0
+50080,1127,2026-02-24,Social,Tablet,Fashion,5,247,0,0,0
+50081,1140,2026-02-25,Paid Ads,Tablet,Electronics,3,270,1,0,0
+50082,1153,2026-02-26,Direct,Mobile,Beauty,1,293,0,0,0
+50083,1166,2026-02-27,Organic Search,Mobile,Home,8,316,0,0,0
+50084,1179,2026-02-28,Email,Mobile,Fashion,6,339,0,0,0
+50085,1192,2026-02-01,Social,Mobile,Electronics,4,362,1,1,215
+50086,1205,2026-02-02,Paid Ads,Mobile,Home,2,385,1,0,0
+50087,1218,2026-02-03,Direct,Mobile,Fashion,9,408,0,0,0
+50088,1231,2026-02-04,Organic Search,Mobile,Electronics,7,31,0,0,0
+50089,1244,2026-02-05,Email,Mobile,Beauty,5,54,0,0,0
+50090,1257,2026-02-06,Social,Mobile,Home,3,77,0,0,0
+50091,1270,2026-02-07,Paid Ads,Desktop,Fashion,1,100,1,1,52
+50092,1283,2026-02-08,Social,Desktop,Electronics,8,123,1,0,0
+50093,1296,2026-02-09,Paid Ads,Desktop,Beauty,6,146,0,0,0
+50094,1309,2026-02-10,Direct,Desktop,Home,4,169,0,0,0
+50095,1322,2026-02-11,Organic Search,Desktop,Fashion,2,192,0,0,0
+50096,1335,2026-02-12,Email,Desktop,Electronics,9,215,1,0,0
+50097,1348,2026-02-13,Social,Desktop,Beauty,7,238,0,0,0
+50098,1361,2026-02-14,Paid Ads,Desktop,Home,5,261,0,0,0
+50099,1374,2026-02-15,Direct,Desktop,Fashion,3,284,1,0,0
+50100,1387,2026-02-16,Organic Search,Tablet,Electronics,1,307,0,0,0
+50101,1400,2026-02-17,Email,Tablet,Beauty,8,330,1,0,0
+50102,1413,2026-02-18,Social,Tablet,Home,6,353,0,0,0
+50103,1426,2026-02-19,Paid Ads,Tablet,Electronics,4,376,0,0,0
+50104,1439,2026-02-20,Direct,Tablet,Beauty,2,399,0,0,0
+50105,1002,2026-02-21,Paid Ads,Tablet,Home,9,422,0,0,0
+50106,1015,2026-02-22,Direct,Tablet,Fashion,7,45,1,1,54
+50107,1028,2026-02-23,Organic Search,Tablet,Electronics,5,68,0,0,0
+50108,1041,2026-02-24,Email,Tablet,Beauty,3,91,0,0,0
+50109,1054,2026-02-25,Social,Mobile,Home,1,114,0,0,0
+50110,1067,2026-02-26,Paid Ads,Mobile,Fashion,8,137,0,0,0
+50111,1080,2026-02-27,Direct,Mobile,Electronics,6,160,1,0,0
+50112,1093,2026-02-28,Organic Search,Mobile,Beauty,4,183,0,0,0
+50113,1106,2026-02-01,Email,Mobile,Home,2,206,1,0,0
+50114,1119,2026-02-02,Social,Mobile,Fashion,9,229,0,0,0
+50115,1132,2026-02-03,Paid Ads,Mobile,Electronics,7,252,0,0,0
+50116,1145,2026-02-04,Direct,Mobile,Beauty,5,275,1,0,0
+50117,1158,2026-02-05,Organic Search,Mobile,Home,3,298,0,0,0
+50118,1171,2026-02-06,Direct,Desktop,Fashion,1,321,0,0,0
+50119,1184,2026-02-07,Organic Search,Desktop,Electronics,8,344,0,0,0
+50120,1197,2026-02-08,Email,Desktop,Home,6,367,1,0,0
+50121,1210,2026-02-09,Social,Desktop,Fashion,4,390,1,1,59.5
+50122,1223,2026-02-10,Paid Ads,Desktop,Electronics,2,413,0,0,0
+50123,1236,2026-02-11,Direct,Desktop,Beauty,9,36,0,0,0
+50124,1249,2026-02-12,Organic Search,Desktop,Home,7,59,0,0,0
+50125,1262,2026-02-13,Email,Desktop,Fashion,5,82,0,0,0
+50126,1275,2026-02-14,Social,Desktop,Electronics,3,105,1,0,0
+50127,1288,2026-02-15,Paid Ads,Tablet,Beauty,1,128,1,1,173
+50128,1301,2026-02-16,Direct,Tablet,Home,8,151,0,0,0
+50129,1314,2026-02-17,Organic Search,Tablet,Fashion,6,174,0,0,0
+50130,1327,2026-02-18,Email,Tablet,Electronics,4,197,0,0,0
+50131,1340,2026-02-19,Organic Search,Tablet,Beauty,2,220,1,0,0
+50132,1353,2026-02-20,Email,Tablet,Home,9,243,0,0,0
+50133,1366,2026-02-21,Social,Tablet,Fashion,7,266,0,0,0
+50134,1379,2026-02-22,Paid Ads,Tablet,Electronics,5,289,1,0,0
+50135,1392,2026-02-23,Direct,Tablet,Beauty,3,312,0,0,0
+50136,1405,2026-02-24,Organic Search,Mobile,Home,1,335,1,1,65
+50137,1418,2026-02-25,Email,Mobile,Electronics,8,358,0,0,0
+50138,1431,2026-02-26,Social,Mobile,Beauty,6,381,0,0,0
+50139,1444,2026-02-27,Paid Ads,Mobile,Home,4,404,0,0,0
+50140,1007,2026-02-28,Direct,Mobile,Fashion,2,427,0,0,0
+50141,1020,2026-02-01,Organic Search,Mobile,Electronics,9,50,1,0,0
+50142,1033,2026-02-02,Email,Mobile,Beauty,7,73,0,0,0
+50143,1046,2026-02-03,Social,Mobile,Home,5,96,0,0,0
+50144,1059,2026-02-04,Email,Mobile,Fashion,3,119,0,0,0
+50145,1072,2026-02-05,Social,Desktop,Electronics,1,142,0,0,0
+50146,1085,2026-02-06,Paid Ads,Desktop,Beauty,8,165,1,0,0
+50147,1098,2026-02-07,Direct,Desktop,Home,6,188,0,0,0
+50148,1111,2026-02-08,Organic Search,Desktop,Fashion,4,211,1,1,292
+50149,1124,2026-02-09,Email,Desktop,Electronics,2,234,0,0,0
+50150,1137,2026-02-10,Social,Desktop,Beauty,9,257,0,0,0
+50151,1150,2026-02-11,Paid Ads,Desktop,Home,7,280,1,1,70.5
+50152,1163,2026-02-12,Direct,Desktop,Fashion,5,303,0,0,0
+50153,1176,2026-02-13,Organic Search,Desktop,Electronics,3,326,0,0,0
+50154,1189,2026-02-14,Email,Tablet,Home,1,349,0,0,0
+50155,1202,2026-02-15,Social,Tablet,Fashion,8,372,1,0,0
+50156,1215,2026-02-16,Paid Ads,Tablet,Electronics,6,395,1,0,0
+50157,1228,2026-02-17,Social,Tablet,Beauty,4,418,0,0,0
+50158,1241,2026-02-18,Paid Ads,Tablet,Home,2,41,0,0,0
+50159,1254,2026-02-19,Direct,Tablet,Fashion,9,64,0,0,0
+50160,1267,2026-02-20,Organic Search,Tablet,Electronics,7,87,0,0,0
+50161,1280,2026-02-21,Email,Tablet,Beauty,5,110,1,0,0
+50162,1293,2026-02-22,Social,Tablet,Home,3,133,1,0,0
+50163,1306,2026-02-23,Paid Ads,Mobile,Fashion,1,156,0,0,0
+50164,1319,2026-02-24,Direct,Mobile,Electronics,8,179,0,0,0
+50165,1332,2026-02-25,Organic Search,Mobile,Beauty,6,202,0,0,0
+50166,1345,2026-02-26,Email,Mobile,Home,4,225,1,1,76
+50167,1358,2026-02-27,Social,Mobile,Fashion,2,248,0,0,0
+50168,1371,2026-02-28,Paid Ads,Mobile,Electronics,9,271,0,0,0
+50169,1384,2026-02-01,Direct,Mobile,Beauty,7,294,1,1,131
+50170,1397,2026-02-02,Paid Ads,Mobile,Home,5,317,0,0,0
+50171,1410,2026-02-03,Direct,Mobile,Electronics,3,340,1,0,0
+50172,1423,2026-02-04,Organic Search,Desktop,Beauty,1,363,0,0,0
+50173,1436,2026-02-05,Email,Desktop,Home,8,386,0,0,0
+50174,1449,2026-02-06,Social,Desktop,Fashion,6,409,0,0,0
+50175,1012,2026-02-07,Paid Ads,Desktop,Electronics,4,32,0,0,0
+50176,1025,2026-02-08,Direct,Desktop,Beauty,2,55,1,0,0
+50177,1038,2026-02-09,Organic Search,Desktop,Home,9,78,0,0,0
+50178,1051,2026-02-10,Email,Desktop,Fashion,7,101,0,0,0
+50179,1064,2026-02-11,Social,Desktop,Electronics,5,124,0,0,0
+50180,1077,2026-02-12,Paid Ads,Desktop,Beauty,3,147,0,0,0
+50181,1090,2026-02-13,Direct,Tablet,Home,1,170,1,1,81.5
+50182,1103,2026-02-14,Organic Search,Tablet,Fashion,8,193,0,0,0
+50183,1116,2026-02-15,Direct,Tablet,Electronics,6,216,1,0,0
+50184,1129,2026-02-16,Organic Search,Tablet,Beauty,4,239,0,0,0
+50185,1142,2026-02-17,Email,Tablet,Home,2,262,0,0,0
+50186,1155,2026-02-18,Social,Tablet,Fashion,9,285,1,0,0
+50187,1168,2026-02-19,Paid Ads,Tablet,Electronics,7,308,0,0,0
+50188,1181,2026-02-20,Direct,Tablet,Home,5,331,0,0,0
+50189,1194,2026-02-21,Organic Search,Tablet,Fashion,3,354,0,0,0
+50190,1207,2026-02-22,Email,Mobile,Electronics,1,377,1,1,250
+50191,1220,2026-02-23,Social,Mobile,Beauty,8,400,1,0,0
+50192,1233,2026-02-24,Paid Ads,Mobile,Home,6,423,0,0,0
+50193,1246,2026-02-25,Direct,Mobile,Fashion,4,46,0,0,0
+50194,1259,2026-02-26,Organic Search,Mobile,Electronics,2,69,0,0,0
+50195,1272,2026-02-27,Email,Mobile,Beauty,9,92,0,0,0
+50196,1285,2026-02-28,Organic Search,Mobile,Home,7,115,1,1,87
+50197,1298,2026-02-01,Email,Mobile,Fashion,5,138,1,0,0
+50198,1311,2026-02-02,Social,Mobile,Electronics,3,161,0,0,0
+50199,1324,2026-02-03,Paid Ads,Desktop,Beauty,1,184,0,0,0
+50200,1337,2026-02-04,Direct,Desktop,Home,8,207,0,0,0
+50201,1350,2026-02-05,Organic Search,Desktop,Fashion,6,230,1,0,0
+50202,1363,2026-02-06,Email,Desktop,Electronics,4,253,0,0,0
+50203,1376,2026-02-07,Social,Desktop,Beauty,2,276,0,0,0
+50204,1389,2026-02-08,Paid Ads,Desktop,Home,9,299,1,0,0
+50205,1402,2026-02-09,Direct,Desktop,Electronics,7,322,0,0,0
+50206,1415,2026-02-10,Organic Search,Desktop,Beauty,5,345,1,0,0
+50207,1428,2026-02-11,Email,Desktop,Home,3,368,0,0,0
+50208,1441,2026-02-12,Social,Tablet,Fashion,1,391,0,0,0
+50209,1004,2026-02-13,Email,Tablet,Electronics,8,414,0,0,0
+50210,1017,2026-02-14,Social,Tablet,Beauty,6,37,0,0,0
+50211,1030,2026-02-15,Paid Ads,Tablet,Home,4,60,1,1,89
+50212,1043,2026-02-16,Direct,Tablet,Fashion,2,83,0,0,0
+50213,1056,2026-02-17,Organic Search,Tablet,Electronics,9,106,0,0,0
+50214,1069,2026-02-18,Email,Tablet,Beauty,7,129,0,0,0
+50215,1082,2026-02-19,Social,Tablet,Home,5,152,0,0,0
+50216,1095,2026-02-20,Paid Ads,Tablet,Fashion,3,175,1,0,0
+50217,1108,2026-02-21,Direct,Mobile,Electronics,1,198,0,0,0
+50218,1121,2026-02-22,Organic Search,Mobile,Beauty,8,221,1,0,0
+50219,1134,2026-02-23,Email,Mobile,Home,6,244,0,0,0
+50220,1147,2026-02-24,Social,Mobile,Fashion,4,267,0,0,0
+50221,1160,2026-02-25,Paid Ads,Mobile,Electronics,2,290,1,0,0
+50222,1173,2026-02-26,Social,Mobile,Home,9,313,0,0,0
+50223,1186,2026-02-27,Paid Ads,Mobile,Fashion,7,336,0,0,0
+50224,1199,2026-02-28,Direct,Mobile,Electronics,5,359,0,0,0
+50225,1212,2026-02-01,Organic Search,Mobile,Beauty,3,382,1,0,0
+50226,1225,2026-02-02,Email,Desktop,Home,1,405,1,1,94.5
+50227,1238,2026-02-03,Social,Desktop,Fashion,8,428,0,0,0
+50228,1251,2026-02-04,Paid Ads,Desktop,Electronics,6,51,0,0,0
+50229,1264,2026-02-05,Direct,Desktop,Beauty,4,74,0,0,0
+50230,1277,2026-02-06,Organic Search,Desktop,Home,2,97,0,0,0
+50231,1290,2026-02-07,Email,Desktop,Fashion,9,120,1,0,0
+50232,1303,2026-02-08,Social,Desktop,Electronics,7,143,1,1,208
+50233,1316,2026-02-09,Paid Ads,Desktop,Beauty,5,166,0,0,0
+50234,1329,2026-02-10,Direct,Desktop,Home,3,189,0,0,0
+50235,1342,2026-02-11,Paid Ads,Tablet,Fashion,1,212,0,0,0
+50236,1355,2026-02-12,Direct,Tablet,Electronics,8,235,1,0,0
+50237,1368,2026-02-13,Organic Search,Tablet,Beauty,6,258,0,0,0
+50238,1381,2026-02-14,Email,Tablet,Home,4,281,0,0,0
+50239,1394,2026-02-15,Social,Tablet,Electronics,2,304,1,0,0
+50240,1407,2026-02-16,Paid Ads,Tablet,Beauty,9,327,0,0,0
+50241,1420,2026-02-17,Direct,Tablet,Home,7,350,1,1,100
+50242,1433,2026-02-18,Organic Search,Tablet,Fashion,5,373,0,0,0
+50243,1446,2026-02-19,Email,Tablet,Electronics,3,396,0,0,0
+50244,1009,2026-02-20,Social,Mobile,Beauty,1,419,0,0,0
+50245,1022,2026-02-21,Paid Ads,Mobile,Home,8,42,0,0,0
+50246,1035,2026-02-22,Direct,Mobile,Fashion,6,65,1,0,0
+50247,1048,2026-02-23,Organic Search,Mobile,Electronics,4,88,0,0,0
+50248,1061,2026-02-24,Direct,Mobile,Beauty,2,111,0,0,0
+50249,1074,2026-02-25,Organic Search,Mobile,Home,9,134,0,0,0
+50250,1087,2026-02-26,Email,Mobile,Fashion,7,157,0,0,0
+50251,1100,2026-02-27,Social,Mobile,Electronics,5,180,1,0,0
+50252,1113,2026-02-28,Paid Ads,Mobile,Beauty,3,203,0,0,0
+50253,1126,2026-02-01,Direct,Desktop,Home,1,226,1,1,47
+50254,1139,2026-02-02,Organic Search,Desktop,Fashion,8,249,0,0,0
+50255,1152,2026-02-03,Email,Desktop,Electronics,6,272,0,0,0
+50256,1165,2026-02-04,Social,Desktop,Home,4,295,1,1,105.5
+50257,1178,2026-02-05,Paid Ads,Desktop,Fashion,2,318,0,0,0
+50258,1191,2026-02-06,Direct,Desktop,Electronics,9,341,0,0,0
+50259,1204,2026-02-07,Organic Search,Desktop,Beauty,7,364,0,0,0
+50260,1217,2026-02-08,Email,Desktop,Home,5,387,1,0,0
+50261,1230,2026-02-09,Organic Search,Desktop,Fashion,3,410,1,0,0
+50262,1243,2026-02-10,Email,Tablet,Electronics,1,33,0,0,0
+50263,1256,2026-02-11,Social,Tablet,Beauty,8,56,0,0,0
+50264,1269,2026-02-12,Paid Ads,Tablet,Home,6,79,0,0,0
+50265,1282,2026-02-13,Direct,Tablet,Fashion,4,102,0,0,0
+50266,1295,2026-02-14,Organic Search,Tablet,Electronics,2,125,1,0,0
+50267,1308,2026-02-15,Email,Tablet,Beauty,9,148,1,0,0
+50268,1321,2026-02-16,Social,Tablet,Home,7,171,0,0,0
+50269,1334,2026-02-17,Paid Ads,Tablet,Fashion,5,194,0,0,0
+50270,1347,2026-02-18,Direct,Tablet,Electronics,3,217,0,0,0
+50271,1360,2026-02-19,Organic Search,Mobile,Beauty,1,240,1,1,111
+50272,1373,2026-02-20,Email,Mobile,Home,8,263,0,0,0
+50273,1386,2026-02-21,Social,Mobile,Electronics,6,286,0,0,0
+50274,1399,2026-02-22,Email,Mobile,Beauty,4,309,1,1,166
+50275,1412,2026-02-23,Social,Mobile,Home,2,332,0,0,0
+50276,1425,2026-02-24,Paid Ads,Mobile,Fashion,9,355,1,0,0
+50277,1438,2026-02-25,Direct,Mobile,Electronics,7,378,0,0,0
+50278,1001,2026-02-26,Organic Search,Mobile,Beauty,5,401,0,0,0
+50279,1014,2026-02-27,Email,Mobile,Home,3,424,0,0,0
+50280,1027,2026-02-28,Social,Desktop,Fashion,1,47,0,0,0
+50281,1040,2026-02-01,Paid Ads,Desktop,Electronics,8,70,1,0,0
+50282,1053,2026-02-02,Direct,Desktop,Beauty,6,93,0,0,0
+50283,1066,2026-02-03,Organic Search,Desktop,Home,4,116,0,0,0
+50284,1079,2026-02-04,Email,Desktop,Fashion,2,139,0,0,0
+50285,1092,2026-02-05,Social,Desktop,Electronics,9,162,0,0,0
+50286,1105,2026-02-06,Paid Ads,Desktop,Beauty,7,185,1,1,116.5
+50287,1118,2026-02-07,Social,Desktop,Home,5,208,0,0,0
+50288,1131,2026-02-08,Paid Ads,Desktop,Fashion,3,231,1,0,0
+50289,1144,2026-02-09,Direct,Tablet,Electronics,1,254,0,0,0
+50290,1157,2026-02-10,Organic Search,Tablet,Home,8,277,0,0,0
+50291,1170,2026-02-11,Email,Tablet,Fashion,6,300,1,0,0
+50292,1183,2026-02-12,Social,Tablet,Electronics,4,323,0,0,0
+50293,1196,2026-02-13,Paid Ads,Tablet,Beauty,2,346,0,0,0
+50294,1209,2026-02-14,Direct,Tablet,Home,9,369,0,0,0
+50295,1222,2026-02-15,Organic Search,Tablet,Fashion,7,392,1,1,285
+50296,1235,2026-02-16,Email,Tablet,Electronics,5,415,1,0,0
+50297,1248,2026-02-17,Social,Tablet,Beauty,3,38,0,0,0
+50298,1261,2026-02-18,Paid Ads,Mobile,Home,1,61,0,0,0
+50299,1274,2026-02-19,Direct,Mobile,Fashion,8,84,0,0,0
+50300,1287,2026-02-20,Paid Ads,Mobile,Electronics,6,107,0,0,0
+50301,1300,2026-02-21,Direct,Mobile,Beauty,4,130,1,1,122
+50302,1313,2026-02-22,Organic Search,Mobile,Home,2,153,1,0,0
+50303,1326,2026-02-23,Email,Mobile,Fashion,9,176,0,0,0
+50304,1339,2026-02-24,Social,Mobile,Electronics,7,199,0,0,0
+50305,1352,2026-02-25,Paid Ads,Mobile,Beauty,5,222,0,0,0
+50306,1365,2026-02-26,Direct,Mobile,Home,3,245,1,0,0
+50307,1378,2026-02-27,Organic Search,Desktop,Electronics,1,268,0,0,0
+50308,1391,2026-02-28,Email,Desktop,Beauty,8,291,0,0,0
+50309,1404,2026-02-01,Social,Desktop,Home,6,314,1,0,0
+50310,1417,2026-02-02,Paid Ads,Desktop,Fashion,4,337,0,0,0
+50311,1430,2026-02-03,Direct,Desktop,Electronics,2,360,1,0,0
+50312,1443,2026-02-04,Organic Search,Desktop,Beauty,9,383,0,0,0
+50313,1006,2026-02-05,Direct,Desktop,Home,7,406,0,0,0
+50314,1019,2026-02-06,Organic Search,Desktop,Fashion,5,429,0,0,0
+50315,1032,2026-02-07,Email,Desktop,Electronics,3,52,0,0,0
+50316,1045,2026-02-08,Social,Tablet,Beauty,1,75,1,1,124
+50317,1058,2026-02-09,Paid Ads,Tablet,Home,8,98,0,0,0
+50318,1071,2026-02-10,Direct,Tablet,Fashion,6,121,0,0,0
+50319,1084,2026-02-11,Organic Search,Tablet,Electronics,4,144,0,0,0
+50320,1097,2026-02-12,Email,Tablet,Beauty,2,167,0,0,0
+50321,1110,2026-02-13,Social,Tablet,Home,9,190,1,0,0
+50322,1123,2026-02-14,Paid Ads,Tablet,Fashion,7,213,0,0,0
+50323,1136,2026-02-15,Direct,Tablet,Electronics,5,236,1,0,0
+50324,1149,2026-02-16,Organic Search,Tablet,Home,3,259,0,0,0
+50325,1162,2026-02-17,Email,Mobile,Fashion,1,282,0,0,0
+50326,1175,2026-02-18,Organic Search,Mobile,Electronics,8,305,1,0,0
+50327,1188,2026-02-19,Email,Mobile,Beauty,6,328,0,0,0
+50328,1201,2026-02-20,Social,Mobile,Home,4,351,0,0,0
+50329,1214,2026-02-21,Paid Ads,Mobile,Fashion,2,374,0,0,0
+50330,1227,2026-02-22,Direct,Mobile,Electronics,9,397,1,0,0
+50331,1240,2026-02-23,Organic Search,Mobile,Beauty,7,420,1,1,129.5
+50332,1253,2026-02-24,Email,Mobile,Home,5,43,0,0,0
+50333,1266,2026-02-25,Social,Mobile,Fashion,3,66,0,0,0
+50334,1279,2026-02-26,Paid Ads,Desktop,Electronics,1,89,0,0,0
+50335,1292,2026-02-27,Direct,Desktop,Beauty,8,112,0,0,0
+50336,1305,2026-02-28,Organic Search,Desktop,Home,6,135,1,0,0
+50337,1318,2026-02-01,Email,Desktop,Fashion,4,158,1,1,243
+50338,1331,2026-02-02,Social,Desktop,Electronics,2,181,0,0,0
+50339,1344,2026-02-03,Email,Desktop,Beauty,9,204,0,0,0
+50340,1357,2026-02-04,Social,Desktop,Home,7,227,0,0,0
+50341,1370,2026-02-05,Paid Ads,Desktop,Electronics,5,250,1,0,0
+50342,1383,2026-02-06,Direct,Desktop,Beauty,3,273,0,0,0
+50343,1396,2026-02-07,Organic Search,Tablet,Home,1,296,0,0,0
+50344,1409,2026-02-08,Email,Tablet,Fashion,8,319,1,0,0
+50345,1422,2026-02-09,Social,Tablet,Electronics,6,342,0,0,0
+50346,1435,2026-02-10,Paid Ads,Tablet,Beauty,4,365,1,1,135
+50347,1448,2026-02-11,Direct,Tablet,Home,2,388,0,0,0
+50348,1011,2026-02-12,Organic Search,Tablet,Fashion,9,411,0,0,0
+50349,1024,2026-02-13,Email,Tablet,Electronics,7,34,0,0,0
+50350,1037,2026-02-14,Social,Tablet,Beauty,5,57,0,0,0
+50351,1050,2026-02-15,Paid Ads,Tablet,Home,3,80,1,0,0
+50352,1063,2026-02-16,Social,Mobile,Fashion,1,103,0,0,0
+50353,1076,2026-02-17,Paid Ads,Mobile,Electronics,8,126,0,0,0
+50354,1089,2026-02-18,Direct,Mobile,Beauty,6,149,0,0,0
+50355,1102,2026-02-19,Organic Search,Mobile,Home,4,172,0,0,0
+50356,1115,2026-02-20,Email,Mobile,Fashion,2,195,1,0,0
+50357,1128,2026-02-21,Social,Mobile,Electronics,9,218,0,0,0
+50358,1141,2026-02-22,Paid Ads,Mobile,Home,7,241,1,1,82
+50359,1154,2026-02-23,Direct,Mobile,Fashion,5,264,0,0,0
+50360,1167,2026-02-24,Organic Search,Mobile,Electronics,3,287,0,0,0
+50361,1180,2026-02-25,Email,Desktop,Beauty,1,310,1,1,140.5
+50362,1193,2026-02-26,Social,Desktop,Home,8,333,0,0,0
+50363,1206,2026-02-27,Paid Ads,Desktop,Fashion,6,356,0,0,0
+50364,1219,2026-02-28,Direct,Desktop,Electronics,4,379,0,0,0
+50365,1232,2026-02-01,Paid Ads,Desktop,Beauty,2,402,1,0,0
+50366,1245,2026-02-02,Direct,Desktop,Home,9,425,1,0,0
+50367,1258,2026-02-03,Organic Search,Desktop,Fashion,7,48,0,0,0
+50368,1271,2026-02-04,Email,Desktop,Electronics,5,71,0,0,0
+50369,1284,2026-02-05,Social,Desktop,Beauty,3,94,0,0,0
+50370,1297,2026-02-06,Paid Ads,Tablet,Home,1,117,0,0,0
+50371,1310,2026-02-07,Direct,Tablet,Fashion,8,140,1,0,0
+50372,1323,2026-02-08,Organic Search,Tablet,Electronics,6,163,1,0,0
+50373,1336,2026-02-09,Email,Tablet,Beauty,4,186,0,0,0
+50374,1349,2026-02-10,Social,Tablet,Home,2,209,0,0,0
+50375,1362,2026-02-11,Paid Ads,Tablet,Electronics,9,232,0,0,0
+50376,1375,2026-02-12,Direct,Tablet,Beauty,7,255,1,1,146
+50377,1388,2026-02-13,Organic Search,Tablet,Home,5,278,0,0,0
+50378,1401,2026-02-14,Direct,Tablet,Fashion,3,301,0,0,0
+50379,1414,2026-02-15,Organic Search,Mobile,Electronics,1,324,1,1,201
+50380,1427,2026-02-16,Email,Mobile,Beauty,8,347,0,0,0
+50381,1440,2026-02-17,Social,Mobile,Home,6,370,1,0,0
+50382,1003,2026-02-18,Paid Ads,Mobile,Fashion,4,393,0,0,0
+50383,1016,2026-02-19,Direct,Mobile,Electronics,2,416,0,0,0
+50384,1029,2026-02-20,Organic Search,Mobile,Beauty,9,39,0,0,0
+50385,1042,2026-02-21,Email,Mobile,Home,7,62,0,0,0
+50386,1055,2026-02-22,Social,Mobile,Fashion,5,85,1,0,0
+50387,1068,2026-02-23,Paid Ads,Mobile,Electronics,3,108,0,0,0
+50388,1081,2026-02-24,Direct,Desktop,Beauty,1,131,0,0,0
+50389,1094,2026-02-25,Organic Search,Desktop,Home,8,154,0,0,0
+50390,1107,2026-02-26,Email,Desktop,Fashion,6,177,0,0,0
+50391,1120,2026-02-27,Organic Search,Desktop,Electronics,4,200,1,1,151.5
+50392,1133,2026-02-28,Email,Desktop,Home,2,223,0,0,0
+50393,1146,2026-02-01,Social,Desktop,Fashion,9,246,1,0,0
+50394,1159,2026-02-02,Paid Ads,Desktop,Electronics,7,269,0,0,0
+50395,1172,2026-02-03,Direct,Desktop,Beauty,5,292,0,0,0
+50396,1185,2026-02-04,Organic Search,Desktop,Home,3,315,1,0,0
+50397,1198,2026-02-05,Email,Tablet,Fashion,1,338,0,0,0
+50398,1211,2026-02-06,Social,Tablet,Electronics,8,361,0,0,0
+50399,1224,2026-02-07,Paid Ads,Tablet,Beauty,6,384,0,0,0
+50400,1237,2026-02-08,Direct,Tablet,Home,4,407,1,1,40
+50401,1250,2026-03-09,Organic Search,Tablet,Fashion,2,30,1,0,0
+50402,1263,2026-03-10,Email,Tablet,Electronics,9,53,0,0,0
+50403,1276,2026-03-11,Social,Tablet,Beauty,7,76,0,0,0
+50404,1289,2026-03-12,Email,Tablet,Home,5,99,0,0,0
+50405,1302,2026-03-13,Social,Tablet,Fashion,3,122,0,0,0
+50406,1315,2026-03-14,Paid Ads,Mobile,Electronics,1,145,1,1,157
+50407,1328,2026-03-15,Direct,Mobile,Beauty,8,168,1,0,0
+50408,1341,2026-03-16,Organic Search,Mobile,Home,6,191,0,0,0
+50409,1354,2026-03-17,Email,Mobile,Electronics,4,214,0,0,0
+50410,1367,2026-03-18,Social,Mobile,Beauty,2,237,0,0,0
+50411,1380,2026-03-19,Paid Ads,Mobile,Home,9,260,1,0,0
+50412,1393,2026-03-20,Direct,Mobile,Fashion,7,283,0,0,0
+50413,1406,2026-03-21,Organic Search,Mobile,Electronics,5,306,0,0,0
+50414,1419,2026-03-22,Email,Mobile,Beauty,3,329,1,0,0
+50415,1432,2026-03-23,Social,Desktop,Home,1,352,0,0,0
+50416,1445,2026-03-24,Paid Ads,Desktop,Fashion,8,375,1,0,0
+50417,1008,2026-03-25,Social,Desktop,Electronics,6,398,0,0,0
+50418,1021,2026-03-26,Paid Ads,Desktop,Beauty,4,421,0,0,0
+50419,1034,2026-03-27,Direct,Desktop,Home,2,44,0,0,0
+50420,1047,2026-03-28,Organic Search,Desktop,Fashion,9,67,0,0,0
+50421,1060,2026-03-01,Email,Desktop,Electronics,7,90,1,1,159
+50422,1073,2026-03-02,Social,Desktop,Beauty,5,113,0,0,0
+50423,1086,2026-03-03,Paid Ads,Desktop,Home,3,136,0,0,0
+50424,1099,2026-03-04,Direct,Tablet,Fashion,1,159,0,0,0
+50425,1112,2026-03-05,Organic Search,Tablet,Electronics,8,182,0,0,0
+50426,1125,2026-03-06,Email,Tablet,Home,6,205,1,0,0
+50427,1138,2026-03-07,Social,Tablet,Fashion,4,228,0,0,0
+50428,1151,2026-03-08,Paid Ads,Tablet,Electronics,2,251,1,0,0
+50429,1164,2026-03-09,Direct,Tablet,Beauty,9,274,0,0,0
+50430,1177,2026-03-10,Paid Ads,Tablet,Home,7,297,0,0,0
+50431,1190,2026-03-11,Direct,Tablet,Fashion,5,320,1,0,0
+50432,1203,2026-03-12,Organic Search,Tablet,Electronics,3,343,0,0,0
+50433,1216,2026-03-13,Email,Mobile,Beauty,1,366,0,0,0
+50434,1229,2026-03-14,Social,Mobile,Home,8,389,0,0,0
+50435,1242,2026-03-15,Paid Ads,Mobile,Fashion,6,412,1,0,0
+50436,1255,2026-03-16,Direct,Mobile,Electronics,4,35,1,1,164.5
+50437,1268,2026-03-17,Organic Search,Mobile,Beauty,2,58,0,0,0
+50438,1281,2026-03-18,Email,Mobile,Home,9,81,0,0,0
+50439,1294,2026-03-19,Social,Mobile,Fashion,7,104,0,0,0
+50440,1307,2026-03-20,Paid Ads,Mobile,Electronics,5,127,0,0,0
+50441,1320,2026-03-21,Direct,Mobile,Beauty,3,150,1,0,0
+50442,1333,2026-03-22,Organic Search,Desktop,Home,1,173,1,1,278
+50443,1346,2026-03-23,Direct,Desktop,Electronics,8,196,0,0,0
+50444,1359,2026-03-24,Organic Search,Desktop,Beauty,6,219,0,0,0
+50445,1372,2026-03-25,Email,Desktop,Home,4,242,0,0,0
+50446,1385,2026-03-26,Social,Desktop,Fashion,2,265,1,0,0
+50447,1398,2026-03-27,Paid Ads,Desktop,Electronics,9,288,0,0,0
+50448,1411,2026-03-28,Direct,Desktop,Beauty,7,311,0,0,0
+50449,1424,2026-03-01,Organic Search,Desktop,Home,5,334,1,0,0
+50450,1437,2026-03-02,Email,Desktop,Fashion,3,357,0,0,0
+50451,1000,2026-03-03,Social,Tablet,Electronics,1,380,1,1,170
+50452,1013,2026-03-04,Paid Ads,Tablet,Beauty,8,403,0,0,0
+50453,1026,2026-03-05,Direct,Tablet,Home,6,426,0,0,0
+50454,1039,2026-03-06,Organic Search,Tablet,Fashion,4,49,0,0,0
+50455,1052,2026-03-07,Email,Tablet,Electronics,2,72,0,0,0
+50456,1065,2026-03-08,Organic Search,Tablet,Beauty,9,95,1,0,0
+50457,1078,2026-03-09,Email,Tablet,Home,7,118,0,0,0
+50458,1091,2026-03-10,Social,Tablet,Fashion,5,141,0,0,0
+50459,1104,2026-03-11,Paid Ads,Tablet,Electronics,3,164,0,0,0
+50460,1117,2026-03-12,Direct,Mobile,Home,1,187,0,0,0
+50461,1130,2026-03-13,Organic Search,Mobile,Fashion,8,210,1,0,0
+50462,1143,2026-03-14,Email,Mobile,Electronics,6,233,0,0,0
+50463,1156,2026-03-15,Social,Mobile,Beauty,4,256,1,1,117
+50464,1169,2026-03-16,Paid Ads,Mobile,Home,2,279,0,0,0
+50465,1182,2026-03-17,Direct,Mobile,Fashion,9,302,0,0,0
+50466,1195,2026-03-18,Organic Search,Mobile,Electronics,7,325,1,1,175.5
+50467,1208,2026-03-19,Email,Mobile,Beauty,5,348,0,0,0
+50468,1221,2026-03-20,Social,Mobile,Home,3,371,0,0,0
+50469,1234,2026-03-21,Email,Desktop,Fashion,1,394,0,0,0
+50470,1247,2026-03-22,Social,Desktop,Electronics,8,417,1,0,0
+50471,1260,2026-03-23,Paid Ads,Desktop,Beauty,6,40,1,0,0
+50472,1273,2026-03-24,Direct,Desktop,Home,4,63,0,0,0
+50473,1286,2026-03-25,Organic Search,Desktop,Fashion,2,86,0,0,0
+50474,1299,2026-03-26,Email,Desktop,Electronics,9,109,0,0,0
+50475,1312,2026-03-27,Social,Desktop,Beauty,7,132,0,0,0
+50476,1325,2026-03-28,Paid Ads,Desktop,Home,5,155,1,0,0
+50477,1338,2026-03-01,Direct,Desktop,Electronics,3,178,1,0,0
+50478,1351,2026-03-02,Organic Search,Tablet,Beauty,1,201,0,0,0
+50479,1364,2026-03-03,Email,Tablet,Home,8,224,0,0,0
+50480,1377,2026-03-04,Social,Tablet,Fashion,6,247,0,0,0
+50481,1390,2026-03-05,Paid Ads,Tablet,Electronics,4,270,1,1,181
+50482,1403,2026-03-06,Social,Tablet,Beauty,2,293,0,0,0
+50483,1416,2026-03-07,Paid Ads,Tablet,Home,9,316,0,0,0
+50484,1429,2026-03-08,Direct,Tablet,Fashion,7,339,1,1,236
+50485,1442,2026-03-09,Organic Search,Tablet,Electronics,5,362,0,0,0
+50486,1005,2026-03-10,Email,Tablet,Beauty,3,385,1,0,0
+50487,1018,2026-03-11,Social,Mobile,Home,1,408,0,0,0
+50488,1031,2026-03-12,Paid Ads,Mobile,Fashion,8,31,0,0,0
+50489,1044,2026-03-13,Direct,Mobile,Electronics,6,54,0,0,0
+50490,1057,2026-03-14,Organic Search,Mobile,Beauty,4,77,0,0,0
+50491,1070,2026-03-15,Email,Mobile,Home,2,100,1,0,0
+50492,1083,2026-03-16,Social,Mobile,Fashion,9,123,0,0,0
+50493,1096,2026-03-17,Paid Ads,Mobile,Electronics,7,146,0,0,0
+50494,1109,2026-03-18,Direct,Mobile,Home,5,169,0,0,0
+50495,1122,2026-03-19,Paid Ads,Mobile,Fashion,3,192,0,0,0
+50496,1135,2026-03-20,Direct,Desktop,Electronics,1,215,1,1,186.5
+50497,1148,2026-03-21,Organic Search,Desktop,Beauty,8,238,0,0,0
+50498,1161,2026-03-22,Email,Desktop,Home,6,261,1,0,0
+50499,1174,2026-03-23,Social,Desktop,Fashion,4,284,0,0,0
+50500,1187,2026-03-24,Paid Ads,Desktop,Electronics,2,307,0,0,0
+50501,1200,2026-03-25,Direct,Desktop,Beauty,9,330,1,0,0
+50502,1213,2026-03-26,Organic Search,Desktop,Home,7,353,0,0,0
+50503,1226,2026-03-27,Email,Desktop,Fashion,5,376,0,0,0
+50504,1239,2026-03-28,Social,Desktop,Electronics,3,399,0,0,0
+50505,1252,2026-03-01,Paid Ads,Tablet,Beauty,1,422,1,1,75
+50506,1265,2026-03-02,Direct,Tablet,Home,8,45,1,0,0
+50507,1278,2026-03-03,Organic Search,Tablet,Fashion,6,68,0,0,0
+50508,1291,2026-03-04,Direct,Tablet,Electronics,4,91,0,0,0
+50509,1304,2026-03-05,Organic Search,Tablet,Beauty,2,114,0,0,0
+50510,1317,2026-03-06,Email,Tablet,Home,9,137,0,0,0
+50511,1330,2026-03-07,Social,Tablet,Electronics,7,160,1,1,192
+50512,1343,2026-03-08,Paid Ads,Tablet,Beauty,5,183,1,0,0
+50513,1356,2026-03-09,Direct,Tablet,Home,3,206,0,0,0
+50514,1369,2026-03-10,Organic Search,Mobile,Fashion,1,229,0,0,0
+50515,1382,2026-03-11,Email,Mobile,Electronics,8,252,0,0,0
+50516,1395,2026-03-12,Social,Mobile,Beauty,6,275,1,0,0
+50517,1408,2026-03-13,Paid Ads,Mobile,Home,4,298,0,0,0
+50518,1421,2026-03-14,Direct,Mobile,Fashion,2,321,0,0,0
+50519,1434,2026-03-15,Organic Search,Mobile,Electronics,9,344,1,0,0
+50520,1447,2026-03-16,Email,Mobile,Beauty,7,367,0,0,0
+50521,1010,2026-03-17,Organic Search,Mobile,Home,5,390,1,0,0
+50522,1023,2026-03-18,Email,Mobile,Fashion,3,413,0,0,0
+50523,1036,2026-03-19,Social,Desktop,Electronics,1,36,0,0,0
+50524,1049,2026-03-20,Paid Ads,Desktop,Beauty,8,59,0,0,0
+50525,1062,2026-03-21,Direct,Desktop,Home,6,82,0,0,0
+50526,1075,2026-03-22,Organic Search,Desktop,Fashion,4,105,1,1,194
+50527,1088,2026-03-23,Email,Desktop,Electronics,2,128,0,0,0
+50528,1101,2026-03-24,Social,Desktop,Home,9,151,0,0,0
+50529,1114,2026-03-25,Paid Ads,Desktop,Fashion,7,174,0,0,0
+50530,1127,2026-03-26,Direct,Desktop,Electronics,5,197,0,0,0
+50531,1140,2026-03-27,Organic Search,Desktop,Beauty,3,220,1,0,0
+50532,1153,2026-03-28,Email,Tablet,Home,1,243,0,0,0
+50533,1166,2026-03-01,Social,Tablet,Fashion,8,266,1,0,0
+50534,1179,2026-03-02,Email,Tablet,Electronics,6,289,0,0,0
+50535,1192,2026-03-03,Social,Tablet,Beauty,4,312,0,0,0
+50536,1205,2026-03-04,Paid Ads,Tablet,Home,2,335,1,0,0
+50537,1218,2026-03-05,Direct,Tablet,Fashion,9,358,0,0,0
+50538,1231,2026-03-06,Organic Search,Tablet,Electronics,7,381,0,0,0
+50539,1244,2026-03-07,Email,Tablet,Beauty,5,404,0,0,0
+50540,1257,2026-03-08,Social,Tablet,Home,3,427,1,0,0
+50541,1270,2026-03-09,Paid Ads,Mobile,Fashion,1,50,1,1,199.5
+50542,1283,2026-03-10,Direct,Mobile,Electronics,8,73,0,0,0
+50543,1296,2026-03-11,Organic Search,Mobile,Beauty,6,96,0,0,0
+50544,1309,2026-03-12,Email,Mobile,Home,4,119,0,0,0
+50545,1322,2026-03-13,Social,Mobile,Electronics,2,142,0,0,0
+50546,1335,2026-03-14,Paid Ads,Mobile,Beauty,9,165,1,0,0
+50547,1348,2026-03-15,Social,Mobile,Home,7,188,1,1,33
+50548,1361,2026-03-16,Paid Ads,Mobile,Fashion,5,211,0,0,0
+50549,1374,2026-03-17,Direct,Mobile,Electronics,3,234,0,0,0
+50550,1387,2026-03-18,Organic Search,Desktop,Beauty,1,257,0,0,0
+50551,1400,2026-03-19,Email,Desktop,Home,8,280,1,0,0
+50552,1413,2026-03-20,Social,Desktop,Fashion,6,303,0,0,0
+50553,1426,2026-03-21,Paid Ads,Desktop,Electronics,4,326,0,0,0
+50554,1439,2026-03-22,Direct,Desktop,Beauty,2,349,1,0,0
+50555,1002,2026-03-23,Organic Search,Desktop,Home,9,372,0,0,0
+50556,1015,2026-03-24,Email,Desktop,Fashion,7,395,1,1,205
+50557,1028,2026-03-25,Social,Desktop,Electronics,5,418,0,0,0
+50558,1041,2026-03-26,Paid Ads,Desktop,Beauty,3,41,0,0,0
+50559,1054,2026-03-27,Direct,Tablet,Home,1,64,0,0,0
+50560,1067,2026-03-28,Paid Ads,Tablet,Fashion,8,87,0,0,0
+50561,1080,2026-03-01,Direct,Tablet,Electronics,6,110,1,0,0
+50562,1093,2026-03-02,Organic Search,Tablet,Home,4,133,0,0,0
+50563,1106,2026-03-03,Email,Tablet,Fashion,2,156,0,0,0
+50564,1119,2026-03-04,Social,Tablet,Electronics,9,179,0,0,0
+50565,1132,2026-03-05,Paid Ads,Tablet,Beauty,7,202,0,0,0
+50566,1145,2026-03-06,Direct,Tablet,Home,5,225,1,0,0
+50567,1158,2026-03-07,Organic Search,Tablet,Fashion,3,248,0,0,0
+50568,1171,2026-03-08,Email,Mobile,Electronics,1,271,1,1,152
+50569,1184,2026-03-09,Social,Mobile,Beauty,8,294,0,0,0
+50570,1197,2026-03-10,Paid Ads,Mobile,Home,6,317,0,0,0
+50571,1210,2026-03-11,Direct,Mobile,Fashion,4,340,1,1,210.5
+50572,1223,2026-03-12,Organic Search,Mobile,Electronics,2,363,0,0,0
+50573,1236,2026-03-13,Direct,Mobile,Beauty,9,386,0,0,0
+50574,1249,2026-03-14,Organic Search,Mobile,Home,7,409,0,0,0
+50575,1262,2026-03-15,Email,Mobile,Fashion,5,32,1,0,0
+50576,1275,2026-03-16,Social,Mobile,Electronics,3,55,1,0,0
+50577,1288,2026-03-17,Paid Ads,Desktop,Beauty,1,78,0,0,0
+50578,1301,2026-03-18,Direct,Desktop,Home,8,101,0,0,0
+50579,1314,2026-03-19,Organic Search,Desktop,Electronics,6,124,0,0,0
+50580,1327,2026-03-20,Email,Desktop,Beauty,4,147,0,0,0
+50581,1340,2026-03-21,Social,Desktop,Home,2,170,1,0,0
+50582,1353,2026-03-22,Paid Ads,Desktop,Fashion,9,193,1,0,0
+50583,1366,2026-03-23,Direct,Desktop,Electronics,7,216,0,0,0
+50584,1379,2026-03-24,Organic Search,Desktop,Beauty,5,239,0,0,0
+50585,1392,2026-03-25,Email,Desktop,Home,3,262,0,0,0
+50586,1405,2026-03-26,Organic Search,Tablet,Fashion,1,285,1,1,216
+50587,1418,2026-03-27,Email,Tablet,Electronics,8,308,0,0,0
+50588,1431,2026-03-28,Social,Tablet,Beauty,6,331,0,0,0
+50589,1444,2026-03-01,Paid Ads,Tablet,Home,4,354,1,1,271
+50590,1007,2026-03-02,Direct,Tablet,Fashion,2,377,0,0,0
+50591,1020,2026-03-03,Organic Search,Tablet,Electronics,9,400,1,0,0
+50592,1033,2026-03-04,Email,Tablet,Beauty,7,423,0,0,0
+50593,1046,2026-03-05,Social,Tablet,Home,5,46,0,0,0
+50594,1059,2026-03-06,Paid Ads,Tablet,Fashion,3,69,0,0,0
+50595,1072,2026-03-07,Direct,Mobile,Electronics,1,92,0,0,0
+50596,1085,2026-03-08,Organic Search,Mobile,Home,8,115,1,0,0
+50597,1098,2026-03-09,Email,Mobile,Fashion,6,138,0,0,0
+50598,1111,2026-03-10,Social,Mobile,Electronics,4,161,0,0,0
+50599,1124,2026-03-11,Email,Mobile,Beauty,2,184,0,0,0
+50600,1137,2026-03-12,Social,Mobile,Home,9,207,0,0,0
+50601,1150,2026-03-13,Paid Ads,Mobile,Fashion,7,230,1,1,221.5
+50602,1163,2026-03-14,Direct,Mobile,Electronics,5,253,0,0,0
+50603,1176,2026-03-15,Organic Search,Mobile,Beauty,3,276,1,0,0
+50604,1189,2026-03-16,Email,Desktop,Home,1,299,0,0,0
+50605,1202,2026-03-17,Social,Desktop,Fashion,8,322,0,0,0
+50606,1215,2026-03-18,Paid Ads,Desktop,Electronics,6,345,1,0,0
+50607,1228,2026-03-19,Direct,Desktop,Beauty,4,368,0,0,0
+50608,1241,2026-03-20,Organic Search,Desktop,Home,2,391,0,0,0
+50609,1254,2026-03-21,Email,Desktop,Fashion,9,414,0,0,0
+50610,1267,2026-03-22,Social,Desktop,Electronics,7,37,1,1,110
+50611,1280,2026-03-23,Paid Ads,Desktop,Beauty,5,60,1,0,0
+50612,1293,2026-03-24,Social,Desktop,Home,3,83,0,0,0
+50613,1306,2026-03-25,Paid Ads,Tablet,Electronics,1,106,0,0,0
+50614,1319,2026-03-26,Direct,Tablet,Beauty,8,129,0,0,0
+50615,1332,2026-03-27,Organic Search,Tablet,Home,6,152,0,0,0
+50616,1345,2026-03-28,Email,Tablet,Fashion,4,175,1,1,227
+50617,1358,2026-03-01,Social,Tablet,Electronics,2,198,1,0,0
+50618,1371,2026-03-02,Paid Ads,Tablet,Beauty,9,221,0,0,0
+50619,1384,2026-03-03,Direct,Tablet,Home,7,244,0,0,0
+50620,1397,2026-03-04,Organic Search,Tablet,Fashion,5,267,0,0,0
+50621,1410,2026-03-05,Email,Tablet,Electronics,3,290,1,0,0
+50622,1423,2026-03-06,Social,Mobile,Beauty,1,313,0,0,0
+50623,1436,2026-03-07,Paid Ads,Mobile,Home,8,336,0,0,0
+50624,1449,2026-03-08,Direct,Mobile,Fashion,6,359,1,0,0
+50625,1012,2026-03-09,Paid Ads,Mobile,Electronics,4,382,0,0,0
+50626,1025,2026-03-10,Direct,Mobile,Beauty,2,405,1,0,0
+50627,1038,2026-03-11,Organic Search,Mobile,Home,9,428,0,0,0
+50628,1051,2026-03-12,Email,Mobile,Fashion,7,51,0,0,0
+50629,1064,2026-03-13,Social,Mobile,Electronics,5,74,0,0,0
+50630,1077,2026-03-14,Paid Ads,Mobile,Home,3,97,0,0,0
+50631,1090,2026-03-15,Direct,Desktop,Fashion,1,120,1,1,229
+50632,1103,2026-03-16,Organic Search,Desktop,Electronics,8,143,0,0,0
+50633,1116,2026-03-17,Email,Desktop,Beauty,6,166,0,0,0
+50634,1129,2026-03-18,Social,Desktop,Home,4,189,0,0,0
+50635,1142,2026-03-19,Paid Ads,Desktop,Fashion,2,212,0,0,0
+50636,1155,2026-03-20,Direct,Desktop,Electronics,9,235,1,0,0
+50637,1168,2026-03-21,Organic Search,Desktop,Beauty,7,258,0,0,0
+50638,1181,2026-03-22,Direct,Desktop,Home,5,281,1,0,0
+50639,1194,2026-03-23,Organic Search,Desktop,Fashion,3,304,0,0,0
+50640,1207,2026-03-24,Email,Tablet,Electronics,1,327,0,0,0
+50641,1220,2026-03-25,Social,Tablet,Beauty,8,350,1,0,0
+50642,1233,2026-03-26,Paid Ads,Tablet,Home,6,373,0,0,0
+50643,1246,2026-03-27,Direct,Tablet,Fashion,4,396,0,0,0
+50644,1259,2026-03-28,Organic Search,Tablet,Electronics,2,419,0,0,0
+50645,1272,2026-03-01,Email,Tablet,Beauty,9,42,1,0,0
+50646,1285,2026-03-02,Social,Tablet,Home,7,65,1,1,234.5
+50647,1298,2026-03-03,Paid Ads,Tablet,Electronics,5,88,0,0,0
+50648,1311,2026-03-04,Direct,Tablet,Beauty,3,111,0,0,0
+50649,1324,2026-03-05,Organic Search,Mobile,Home,1,134,0,0,0
+50650,1337,2026-03-06,Email,Mobile,Fashion,8,157,0,0,0
+50651,1350,2026-03-07,Organic Search,Mobile,Electronics,6,180,1,0,0
+50652,1363,2026-03-08,Email,Mobile,Beauty,4,203,1,1,68
+50653,1376,2026-03-09,Social,Mobile,Home,2,226,0,0,0
+50654,1389,2026-03-10,Paid Ads,Mobile,Fashion,9,249,0,0,0
+50655,1402,2026-03-11,Direct,Mobile,Electronics,7,272,0,0,0
+50656,1415,2026-03-12,Organic Search,Mobile,Beauty,5,295,1,0,0
+50657,1428,2026-03-13,Email,Mobile,Home,3,318,0,0,0
+50658,1441,2026-03-14,Social,Desktop,Fashion,1,341,0,0,0
+50659,1004,2026-03-15,Paid Ads,Desktop,Electronics,8,364,1,0,0
+50660,1017,2026-03-16,Direct,Desktop,Beauty,6,387,0,0,0
+50661,1030,2026-03-17,Organic Search,Desktop,Home,4,410,1,1,240
+50662,1043,2026-03-18,Email,Desktop,Fashion,2,33,0,0,0
+50663,1056,2026-03-19,Social,Desktop,Electronics,9,56,0,0,0
+50664,1069,2026-03-20,Email,Desktop,Home,7,79,0,0,0
+50665,1082,2026-03-21,Social,Desktop,Fashion,5,102,0,0,0
+50666,1095,2026-03-22,Paid Ads,Desktop,Electronics,3,125,1,0,0
+50667,1108,2026-03-23,Direct,Tablet,Beauty,1,148,0,0,0
+50668,1121,2026-03-24,Organic Search,Tablet,Home,8,171,0,0,0
+50669,1134,2026-03-25,Email,Tablet,Fashion,6,194,0,0,0
+50670,1147,2026-03-26,Social,Tablet,Electronics,4,217,0,0,0
+50671,1160,2026-03-27,Paid Ads,Tablet,Beauty,2,240,1,0,0
+50672,1173,2026-03-28,Direct,Tablet,Home,9,263,0,0,0
+50673,1186,2026-03-01,Organic Search,Tablet,Fashion,7,286,1,1,187
+50674,1199,2026-03-02,Email,Tablet,Electronics,5,309,0,0,0
+50675,1212,2026-03-03,Social,Tablet,Beauty,3,332,0,0,0
+50676,1225,2026-03-04,Paid Ads,Mobile,Home,1,355,1,1,245.5
+50677,1238,2026-03-05,Social,Mobile,Fashion,8,378,0,0,0
+50678,1251,2026-03-06,Paid Ads,Mobile,Electronics,6,401,0,0,0
+50679,1264,2026-03-07,Direct,Mobile,Beauty,4,424,0,0,0
+50680,1277,2026-03-08,Organic Search,Mobile,Home,2,47,1,0,0
+50681,1290,2026-03-09,Email,Mobile,Electronics,9,70,1,0,0
+50682,1303,2026-03-10,Social,Mobile,Beauty,7,93,0,0,0
+50683,1316,2026-03-11,Paid Ads,Mobile,Home,5,116,0,0,0
+50684,1329,2026-03-12,Direct,Mobile,Fashion,3,139,0,0,0
+50685,1342,2026-03-13,Organic Search,Desktop,Electronics,1,162,0,0,0
+50686,1355,2026-03-14,Email,Desktop,Beauty,8,185,1,0,0
+50687,1368,2026-03-15,Social,Desktop,Home,6,208,1,0,0
+50688,1381,2026-03-16,Paid Ads,Desktop,Fashion,4,231,0,0,0
+50689,1394,2026-03-17,Direct,Desktop,Electronics,2,254,0,0,0
+50690,1407,2026-03-18,Paid Ads,Desktop,Beauty,9,277,0,0,0
+50691,1420,2026-03-19,Direct,Desktop,Home,7,300,1,1,251
+50692,1433,2026-03-20,Organic Search,Desktop,Fashion,5,323,0,0,0
+50693,1446,2026-03-21,Email,Desktop,Electronics,3,346,0,0,0
+50694,1009,2026-03-22,Social,Tablet,Beauty,1,369,1,1,26
+50695,1022,2026-03-23,Paid Ads,Tablet,Home,8,392,0,0,0
+50696,1035,2026-03-24,Direct,Tablet,Fashion,6,415,1,0,0
+50697,1048,2026-03-25,Organic Search,Tablet,Electronics,4,38,0,0,0
+50698,1061,2026-03-26,Email,Tablet,Home,2,61,0,0,0
+50699,1074,2026-03-27,Social,Tablet,Fashion,9,84,0,0,0
+50700,1087,2026-03-28,Paid Ads,Tablet,Electronics,7,107,0,0,0
+50701,1100,2026-03-01,Direct,Tablet,Beauty,5,130,1,0,0
+50702,1113,2026-03-02,Organic Search,Tablet,Home,3,153,0,0,0
+50703,1126,2026-03-03,Direct,Mobile,Fashion,1,176,0,0,0
+50704,1139,2026-03-04,Organic Search,Mobile,Electronics,8,199,0,0,0
+50705,1152,2026-03-05,Email,Mobile,Beauty,6,222,0,0,0
+50706,1165,2026-03-06,Social,Mobile,Home,4,245,1,1,256.5
+50707,1178,2026-03-07,Paid Ads,Mobile,Fashion,2,268,0,0,0
+50708,1191,2026-03-08,Direct,Mobile,Electronics,9,291,1,0,0
+50709,1204,2026-03-09,Organic Search,Mobile,Beauty,7,314,0,0,0
+50710,1217,2026-03-10,Email,Mobile,Home,5,337,0,0,0
+50711,1230,2026-03-11,Social,Mobile,Fashion,3,360,1,0,0
+50712,1243,2026-03-12,Paid Ads,Desktop,Electronics,1,383,0,0,0
+50713,1256,2026-03-13,Direct,Desktop,Beauty,8,406,0,0,0
+50714,1269,2026-03-14,Organic Search,Desktop,Home,6,429,0,0,0
+50715,1282,2026-03-15,Email,Desktop,Electronics,4,52,1,1,145
+50716,1295,2026-03-16,Organic Search,Desktop,Beauty,2,75,1,0,0
+50717,1308,2026-03-17,Email,Desktop,Home,9,98,0,0,0
+50718,1321,2026-03-18,Social,Desktop,Fashion,7,121,0,0,0
+50719,1334,2026-03-19,Paid Ads,Desktop,Electronics,5,144,0,0,0
+50720,1347,2026-03-20,Direct,Desktop,Beauty,3,167,0,0,0
+50721,1360,2026-03-21,Organic Search,Tablet,Home,1,190,1,1,262
+50722,1373,2026-03-22,Email,Tablet,Fashion,8,213,1,0,0
+50723,1386,2026-03-23,Social,Tablet,Electronics,6,236,0,0,0
+50724,1399,2026-03-24,Paid Ads,Tablet,Beauty,4,259,0,0,0
+50725,1412,2026-03-25,Direct,Tablet,Home,2,282,0,0,0
+50726,1425,2026-03-26,Organic Search,Tablet,Fashion,9,305,1,0,0
+50727,1438,2026-03-27,Email,Tablet,Electronics,7,328,0,0,0
+50728,1001,2026-03-28,Social,Tablet,Beauty,5,351,0,0,0
+50729,1014,2026-03-01,Email,Tablet,Home,3,374,1,0,0
+50730,1027,2026-03-02,Social,Mobile,Fashion,1,397,0,0,0
+50731,1040,2026-03-03,Paid Ads,Mobile,Electronics,8,420,1,0,0
+50732,1053,2026-03-04,Direct,Mobile,Home,6,43,0,0,0
+50733,1066,2026-03-05,Organic Search,Mobile,Fashion,4,66,0,0,0
+50734,1079,2026-03-06,Email,Mobile,Electronics,2,89,0,0,0
+50735,1092,2026-03-07,Social,Mobile,Beauty,9,112,0,0,0
+50736,1105,2026-03-08,Paid Ads,Mobile,Home,7,135,1,1,264
+50737,1118,2026-03-09,Direct,Mobile,Fashion,5,158,0,0,0
+50738,1131,2026-03-10,Organic Search,Mobile,Electronics,3,181,0,0,0
+50739,1144,2026-03-11,Email,Desktop,Beauty,1,204,0,0,0
+50740,1157,2026-03-12,Social,Desktop,Home,8,227,0,0,0
+50741,1170,2026-03-13,Paid Ads,Desktop,Fashion,6,250,1,0,0
+50742,1183,2026-03-14,Social,Desktop,Electronics,4,273,0,0,0
+50743,1196,2026-03-15,Paid Ads,Desktop,Beauty,2,296,1,0,0
+50744,1209,2026-03-16,Direct,Desktop,Home,9,319,0,0,0
+50745,1222,2026-03-17,Organic Search,Desktop,Fashion,7,342,0,0,0
+50746,1235,2026-03-18,Email,Desktop,Electronics,5,365,1,0,0
+50747,1248,2026-03-19,Social,Desktop,Beauty,3,388,0,0,0
+50748,1261,2026-03-20,Paid Ads,Tablet,Home,1,411,0,0,0
+50749,1274,2026-03-21,Direct,Tablet,Electronics,8,34,0,0,0
+50750,1287,2026-03-22,Organic Search,Tablet,Beauty,6,57,1,0,0
+50751,1300,2026-03-23,Email,Tablet,Home,4,80,1,1,269.5
+50752,1313,2026-03-24,Social,Tablet,Fashion,2,103,0,0,0
+50753,1326,2026-03-25,Paid Ads,Tablet,Electronics,9,126,0,0,0
+50754,1339,2026-03-26,Direct,Tablet,Beauty,7,149,0,0,0
+50755,1352,2026-03-27,Paid Ads,Tablet,Home,5,172,0,0,0
+50756,1365,2026-03-28,Direct,Tablet,Fashion,3,195,1,0,0
+50757,1378,2026-03-01,Organic Search,Mobile,Electronics,1,218,1,1,103
+50758,1391,2026-03-02,Email,Mobile,Beauty,8,241,0,0,0
+50759,1404,2026-03-03,Social,Mobile,Home,6,264,0,0,0
+50760,1417,2026-03-04,Paid Ads,Mobile,Fashion,4,287,0,0,0
+50761,1430,2026-03-05,Direct,Mobile,Electronics,2,310,1,0,0
+50762,1443,2026-03-06,Organic Search,Mobile,Beauty,9,333,0,0,0
+50763,1006,2026-03-07,Email,Mobile,Home,7,356,0,0,0
+50764,1019,2026-03-08,Social,Mobile,Fashion,5,379,1,0,0
+50765,1032,2026-03-09,Paid Ads,Mobile,Electronics,3,402,0,0,0
+50766,1045,2026-03-10,Direct,Desktop,Home,1,425,1,1,275
+50767,1058,2026-03-11,Organic Search,Desktop,Fashion,8,48,0,0,0
+50768,1071,2026-03-12,Direct,Desktop,Electronics,6,71,0,0,0
+50769,1084,2026-03-13,Organic Search,Desktop,Beauty,4,94,0,0,0
+50770,1097,2026-03-14,Email,Desktop,Home,2,117,0,0,0
+50771,1110,2026-03-15,Social,Desktop,Fashion,9,140,1,0,0
+50772,1123,2026-03-16,Paid Ads,Desktop,Electronics,7,163,0,0,0
+50773,1136,2026-03-17,Direct,Desktop,Beauty,5,186,0,0,0
+50774,1149,2026-03-18,Organic Search,Desktop,Home,3,209,0,0,0
+50775,1162,2026-03-19,Email,Tablet,Fashion,1,232,0,0,0
+50776,1175,2026-03-20,Social,Tablet,Electronics,8,255,1,0,0
+50777,1188,2026-03-21,Paid Ads,Tablet,Beauty,6,278,0,0,0
+50778,1201,2026-03-22,Direct,Tablet,Home,4,301,1,1,222
+50779,1214,2026-03-23,Organic Search,Tablet,Fashion,2,324,0,0,0
+50780,1227,2026-03-24,Email,Tablet,Electronics,9,347,0,0,0
+50781,1240,2026-03-25,Organic Search,Tablet,Beauty,7,370,1,1,280.5
+50782,1253,2026-03-26,Email,Tablet,Home,5,393,0,0,0
+50783,1266,2026-03-27,Social,Tablet,Electronics,3,416,0,0,0
+50784,1279,2026-03-28,Paid Ads,Mobile,Beauty,1,39,0,0,0
+50785,1292,2026-03-01,Direct,Mobile,Home,8,62,1,0,0
+50786,1305,2026-03-02,Organic Search,Mobile,Fashion,6,85,1,0,0
+50787,1318,2026-03-03,Email,Mobile,Electronics,4,108,0,0,0
+50788,1331,2026-03-04,Social,Mobile,Beauty,2,131,0,0,0
+50789,1344,2026-03-05,Paid Ads,Mobile,Home,9,154,0,0,0
+50790,1357,2026-03-06,Direct,Mobile,Fashion,7,177,0,0,0
+50791,1370,2026-03-07,Organic Search,Mobile,Electronics,5,200,1,0,0
+50792,1383,2026-03-08,Email,Mobile,Beauty,3,223,1,0,0
+50793,1396,2026-03-09,Social,Desktop,Home,1,246,0,0,0
+50794,1409,2026-03-10,Email,Desktop,Fashion,8,269,0,0,0
+50795,1422,2026-03-11,Social,Desktop,Electronics,6,292,0,0,0
+50796,1435,2026-03-12,Paid Ads,Desktop,Beauty,4,315,1,1,286
+50797,1448,2026-03-13,Direct,Desktop,Home,2,338,0,0,0
+50798,1011,2026-03-14,Organic Search,Desktop,Fashion,9,361,0,0,0
+50799,1024,2026-03-15,Email,Desktop,Electronics,7,384,1,1,61
+50800,1037,2026-03-16,Social,Desktop,Home,5,407,0,0,0
+50801,1050,2026-04-17,Paid Ads,Desktop,Fashion,3,30,1,0,0
+50802,1063,2026-04-18,Direct,Tablet,Electronics,1,53,0,0,0
+50803,1076,2026-04-19,Organic Search,Tablet,Beauty,8,76,0,0,0
+50804,1089,2026-04-20,Email,Tablet,Home,6,99,0,0,0
+50805,1102,2026-04-21,Social,Tablet,Fashion,4,122,0,0,0
+50806,1115,2026-04-22,Paid Ads,Tablet,Electronics,2,145,1,0,0
+50807,1128,2026-04-23,Social,Tablet,Beauty,9,168,0,0,0
+50808,1141,2026-04-24,Paid Ads,Tablet,Home,7,191,0,0,0
+50809,1154,2026-04-25,Direct,Tablet,Fashion,5,214,0,0,0
+50810,1167,2026-04-26,Organic Search,Tablet,Electronics,3,237,0,0,0
+50811,1180,2026-04-27,Email,Mobile,Beauty,1,260,1,1,291.5
+50812,1193,2026-04-28,Social,Mobile,Home,8,283,0,0,0
+50813,1206,2026-04-01,Paid Ads,Mobile,Fashion,6,306,1,0,0
+50814,1219,2026-04-02,Direct,Mobile,Electronics,4,329,0,0,0
+50815,1232,2026-04-03,Organic Search,Mobile,Beauty,2,352,0,0,0
+50816,1245,2026-04-04,Email,Mobile,Home,9,375,1,0,0
+50817,1258,2026-04-05,Social,Mobile,Electronics,7,398,0,0,0
+50818,1271,2026-04-06,Paid Ads,Mobile,Beauty,5,421,0,0,0
+50819,1284,2026-04-07,Direct,Mobile,Home,3,44,0,0,0
+50820,1297,2026-04-08,Paid Ads,Desktop,Fashion,1,67,1,1,180
+50821,1310,2026-04-09,Direct,Desktop,Electronics,8,90,1,0,0
+50822,1323,2026-04-10,Organic Search,Desktop,Beauty,6,113,0,0,0
+50823,1336,2026-04-11,Email,Desktop,Home,4,136,0,0,0
+50824,1349,2026-04-12,Social,Desktop,Fashion,2,159,0,0,0
+50825,1362,2026-04-13,Paid Ads,Desktop,Electronics,9,182,0,0,0
+50826,1375,2026-04-14,Direct,Desktop,Beauty,7,205,1,1,297
+50827,1388,2026-04-15,Organic Search,Desktop,Home,5,228,1,0,0
+50828,1401,2026-04-16,Email,Desktop,Fashion,3,251,0,0,0
+50829,1414,2026-04-17,Social,Tablet,Electronics,1,274,0,0,0
+50830,1427,2026-04-18,Paid Ads,Tablet,Beauty,8,297,0,0,0
+50831,1440,2026-04-19,Direct,Tablet,Home,6,320,1,0,0
+50832,1003,2026-04-20,Organic Search,Tablet,Fashion,4,343,0,0,0
+50833,1016,2026-04-21,Direct,Tablet,Electronics,2,366,0,0,0
+50834,1029,2026-04-22,Organic Search,Tablet,Home,9,389,1,0,0
+50835,1042,2026-04-23,Email,Tablet,Fashion,7,412,0,0,0
+50836,1055,2026-04-24,Social,Tablet,Electronics,5,35,1,0,0
+50837,1068,2026-04-25,Paid Ads,Tablet,Beauty,3,58,0,0,0
+50838,1081,2026-04-26,Direct,Mobile,Home,1,81,0,0,0
+50839,1094,2026-04-27,Organic Search,Mobile,Fashion,8,104,0,0,0
+50840,1107,2026-04-28,Email,Mobile,Electronics,6,127,0,0,0
+50841,1120,2026-04-01,Social,Mobile,Beauty,4,150,1,1,19
+50842,1133,2026-04-02,Paid Ads,Mobile,Home,2,173,0,0,0
+50843,1146,2026-04-03,Direct,Mobile,Fashion,9,196,0,0,0
+50844,1159,2026-04-04,Organic Search,Mobile,Electronics,7,219,0,0,0
+50845,1172,2026-04-05,Email,Mobile,Beauty,5,242,0,0,0
+50846,1185,2026-04-06,Organic Search,Mobile,Home,3,265,1,0,0
+50847,1198,2026-04-07,Email,Desktop,Fashion,1,288,0,0,0
+50848,1211,2026-04-08,Social,Desktop,Electronics,8,311,1,0,0
+50849,1224,2026-04-09,Paid Ads,Desktop,Beauty,6,334,0,0,0
+50850,1237,2026-04-10,Direct,Desktop,Home,4,357,0,0,0
+50851,1250,2026-04-11,Organic Search,Desktop,Electronics,2,380,1,0,0
+50852,1263,2026-04-12,Email,Desktop,Beauty,9,403,0,0,0
+50853,1276,2026-04-13,Social,Desktop,Home,7,426,0,0,0
+50854,1289,2026-04-14,Paid Ads,Desktop,Fashion,5,49,0,0,0
+50855,1302,2026-04-15,Direct,Desktop,Electronics,3,72,1,0,0
+50856,1315,2026-04-16,Organic Search,Tablet,Beauty,1,95,1,1,24.5
+50857,1328,2026-04-17,Email,Tablet,Home,8,118,0,0,0
+50858,1341,2026-04-18,Social,Tablet,Fashion,6,141,0,0,0
+50859,1354,2026-04-19,Email,Tablet,Electronics,4,164,0,0,0
+50860,1367,2026-04-20,Social,Tablet,Beauty,2,187,0,0,0
+50861,1380,2026-04-21,Paid Ads,Tablet,Home,9,210,1,0,0
+50862,1393,2026-04-22,Direct,Tablet,Fashion,7,233,1,1,138
+50863,1406,2026-04-23,Organic Search,Tablet,Electronics,5,256,0,0,0
+50864,1419,2026-04-24,Email,Tablet,Beauty,3,279,0,0,0
+50865,1432,2026-04-25,Social,Mobile,Home,1,302,0,0,0
+50866,1445,2026-04-26,Paid Ads,Mobile,Fashion,8,325,1,0,0
+50867,1008,2026-04-27,Direct,Mobile,Electronics,6,348,0,0,0
+50868,1021,2026-04-28,Organic Search,Mobile,Home,4,371,0,0,0
+50869,1034,2026-04-01,Email,Mobile,Fashion,2,394,1,0,0
+50870,1047,2026-04-02,Social,Mobile,Electronics,9,417,0,0,0
+50871,1060,2026-04-03,Paid Ads,Mobile,Beauty,7,40,1,1,30
+50872,1073,2026-04-04,Social,Mobile,Home,5,63,0,0,0
+50873,1086,2026-04-05,Paid Ads,Mobile,Fashion,3,86,0,0,0
+50874,1099,2026-04-06,Direct,Desktop,Electronics,1,109,0,0,0
+50875,1112,2026-04-07,Organic Search,Desktop,Beauty,8,132,0,0,0
+50876,1125,2026-04-08,Email,Desktop,Home,6,155,1,0,0
+50877,1138,2026-04-09,Social,Desktop,Fashion,4,178,0,0,0
+50878,1151,2026-04-10,Paid Ads,Desktop,Electronics,2,201,0,0,0
+50879,1164,2026-04-11,Direct,Desktop,Beauty,9,224,0,0,0
+50880,1177,2026-04-12,Organic Search,Desktop,Home,7,247,0,0,0
+50881,1190,2026-04-13,Email,Desktop,Fashion,5,270,1,0,0
+50882,1203,2026-04-14,Social,Desktop,Electronics,3,293,0,0,0
+50883,1216,2026-04-15,Paid Ads,Tablet,Beauty,1,316,1,1,257
+50884,1229,2026-04-16,Direct,Tablet,Home,8,339,0,0,0
+50885,1242,2026-04-17,Paid Ads,Tablet,Electronics,6,362,0,0,0
+50886,1255,2026-04-18,Direct,Tablet,Beauty,4,385,1,1,35.5
+50887,1268,2026-04-19,Organic Search,Tablet,Home,2,408,0,0,0
+50888,1281,2026-04-20,Email,Tablet,Fashion,9,31,0,0,0
+50889,1294,2026-04-21,Social,Tablet,Electronics,7,54,0,0,0
+50890,1307,2026-04-22,Paid Ads,Tablet,Beauty,5,77,1,0,0
+50891,1320,2026-04-23,Direct,Tablet,Home,3,100,1,0,0
+50892,1333,2026-04-24,Organic Search,Mobile,Fashion,1,123,0,0,0
+50893,1346,2026-04-25,Email,Mobile,Electronics,8,146,0,0,0
+50894,1359,2026-04-26,Social,Mobile,Beauty,6,169,0,0,0
+50895,1372,2026-04-27,Paid Ads,Mobile,Home,4,192,0,0,0
+50896,1385,2026-04-28,Direct,Mobile,Fashion,2,215,1,0,0
+50897,1398,2026-04-01,Organic Search,Mobile,Electronics,9,238,1,0,0
+50898,1411,2026-04-02,Direct,Mobile,Beauty,7,261,0,0,0
+50899,1424,2026-04-03,Organic Search,Mobile,Home,5,284,0,0,0
+50900,1437,2026-04-04,Email,Mobile,Fashion,3,307,0,0,0
+50901,1000,2026-04-05,Social,Desktop,Electronics,1,330,1,1,41
+50902,1013,2026-04-06,Paid Ads,Desktop,Home,8,353,0,0,0
+50903,1026,2026-04-07,Direct,Desktop,Fashion,6,376,0,0,0
+50904,1039,2026-04-08,Organic Search,Desktop,Electronics,4,399,1,1,96
+50905,1052,2026-04-09,Email,Desktop,Beauty,2,422,0,0,0
+50906,1065,2026-04-10,Social,Desktop,Home,9,45,1,0,0
+50907,1078,2026-04-11,Paid Ads,Desktop,Fashion,7,68,0,0,0
+50908,1091,2026-04-12,Direct,Desktop,Electronics,5,91,0,0,0
+50909,1104,2026-04-13,Organic Search,Desktop,Beauty,3,114,0,0,0
+50910,1117,2026-04-14,Email,Tablet,Home,1,137,0,0,0
+50911,1130,2026-04-15,Organic Search,Tablet,Fashion,8,160,1,0,0
+50912,1143,2026-04-16,Email,Tablet,Electronics,6,183,0,0,0
+50913,1156,2026-04-17,Social,Tablet,Beauty,4,206,0,0,0
+50914,1169,2026-04-18,Paid Ads,Tablet,Home,2,229,0,0,0
+50915,1182,2026-04-19,Direct,Tablet,Fashion,9,252,0,0,0
+50916,1195,2026-04-20,Organic Search,Tablet,Electronics,7,275,1,1,46.5
+50917,1208,2026-04-21,Email,Tablet,Beauty,5,298,0,0,0
+50918,1221,2026-04-22,Social,Tablet,Home,3,321,1,0,0
+50919,1234,2026-04-23,Paid Ads,Mobile,Electronics,1,344,0,0,0
+50920,1247,2026-04-24,Direct,Mobile,Beauty,8,367,0,0,0
+50921,1260,2026-04-25,Organic Search,Mobile,Home,6,390,1,0,0
+50922,1273,2026-04-26,Email,Mobile,Fashion,4,413,0,0,0
+50923,1286,2026-04-27,Social,Mobile,Electronics,2,36,0,0,0
+50924,1299,2026-04-28,Email,Mobile,Beauty,9,59,0,0,0
+50925,1312,2026-04-01,Social,Mobile,Home,7,82,1,1,215
+50926,1325,2026-04-02,Paid Ads,Mobile,Fashion,5,105,1,0,0
+50927,1338,2026-04-03,Direct,Mobile,Electronics,3,128,0,0,0
+50928,1351,2026-04-04,Organic Search,Desktop,Beauty,1,151,0,0,0
+50929,1364,2026-04-05,Email,Desktop,Home,8,174,0,0,0
+50930,1377,2026-04-06,Social,Desktop,Fashion,6,197,0,0,0
+50931,1390,2026-04-07,Paid Ads,Desktop,Electronics,4,220,1,1,52
+50932,1403,2026-04-08,Direct,Desktop,Beauty,2,243,1,0,0
+50933,1416,2026-04-09,Organic Search,Desktop,Home,9,266,0,0,0
+50934,1429,2026-04-10,Email,Desktop,Fashion,7,289,0,0,0
+50935,1442,2026-04-11,Social,Desktop,Electronics,5,312,0,0,0
+50936,1005,2026-04-12,Paid Ads,Desktop,Home,3,335,1,0,0
+50937,1018,2026-04-13,Social,Tablet,Fashion,1,358,0,0,0
+50938,1031,2026-04-14,Paid Ads,Tablet,Electronics,8,381,0,0,0
+50939,1044,2026-04-15,Direct,Tablet,Beauty,6,404,1,0,0
+50940,1057,2026-04-16,Organic Search,Tablet,Home,4,427,0,0,0
+50941,1070,2026-04-17,Email,Tablet,Fashion,2,50,1,0,0
+50942,1083,2026-04-18,Social,Tablet,Electronics,9,73,0,0,0
+50943,1096,2026-04-19,Paid Ads,Tablet,Beauty,7,96,0,0,0
+50944,1109,2026-04-20,Direct,Tablet,Home,5,119,0,0,0
+50945,1122,2026-04-21,Organic Search,Tablet,Fashion,3,142,0,0,0
+50946,1135,2026-04-22,Email,Mobile,Electronics,1,165,1,1,54
+50947,1148,2026-04-23,Social,Mobile,Beauty,8,188,0,0,0
+50948,1161,2026-04-24,Paid Ads,Mobile,Home,6,211,0,0,0
+50949,1174,2026-04-25,Direct,Mobile,Fashion,4,234,0,0,0
+50950,1187,2026-04-26,Paid Ads,Mobile,Electronics,2,257,0,0,0
+50951,1200,2026-04-27,Direct,Mobile,Beauty,9,280,1,0,0
+50952,1213,2026-04-28,Organic Search,Mobile,Home,7,303,0,0,0
+50953,1226,2026-04-01,Email,Mobile,Electronics,5,326,1,0,0
+50954,1239,2026-04-02,Social,Mobile,Beauty,3,349,0,0,0
+50955,1252,2026-04-03,Paid Ads,Desktop,Home,1,372,0,0,0
+50956,1265,2026-04-04,Direct,Desktop,Fashion,8,395,1,0,0
+50957,1278,2026-04-05,Organic Search,Desktop,Electronics,6,418,0,0,0
+50958,1291,2026-04-06,Email,Desktop,Beauty,4,41,0,0,0
+50959,1304,2026-04-07,Social,Desktop,Home,2,64,0,0,0
+50960,1317,2026-04-08,Paid Ads,Desktop,Fashion,9,87,1,0,0
+50961,1330,2026-04-09,Direct,Desktop,Electronics,7,110,1,1,59.5
+50962,1343,2026-04-10,Organic Search,Desktop,Beauty,5,133,0,0,0
+50963,1356,2026-04-11,Direct,Desktop,Home,3,156,0,0,0
+50964,1369,2026-04-12,Organic Search,Tablet,Fashion,1,179,0,0,0
+50965,1382,2026-04-13,Email,Tablet,Electronics,8,202,0,0,0
+50966,1395,2026-04-14,Social,Tablet,Beauty,6,225,1,0,0
+50967,1408,2026-04-15,Paid Ads,Tablet,Home,4,248,1,1,173
+50968,1421,2026-04-16,Direct,Tablet,Fashion,2,271,0,0,0
+50969,1434,2026-04-17,Organic Search,Tablet,Electronics,9,294,0,0,0
+50970,1447,2026-04-18,Email,Tablet,Home,7,317,0,0,0
+50971,1010,2026-04-19,Social,Tablet,Fashion,5,340,1,0,0
+50972,1023,2026-04-20,Paid Ads,Tablet,Electronics,3,363,0,0,0
+50973,1036,2026-04-21,Direct,Mobile,Beauty,1,386,0,0,0
+50974,1049,2026-04-22,Organic Search,Mobile,Home,8,409,1,0,0
+50975,1062,2026-04-23,Email,Mobile,Fashion,6,32,0,0,0
+50976,1075,2026-04-24,Organic Search,Mobile,Electronics,4,55,1,1,65
+50977,1088,2026-04-25,Email,Mobile,Beauty,2,78,0,0,0
+50978,1101,2026-04-26,Social,Mobile,Home,9,101,0,0,0
+50979,1114,2026-04-27,Paid Ads,Mobile,Fashion,7,124,0,0,0
+50980,1127,2026-04-28,Direct,Mobile,Electronics,5,147,0,0,0
+50981,1140,2026-04-01,Organic Search,Mobile,Beauty,3,170,1,0,0
+50982,1153,2026-04-02,Email,Desktop,Home,1,193,0,0,0
+50983,1166,2026-04-03,Social,Desktop,Fashion,8,216,0,0,0
+50984,1179,2026-04-04,Paid Ads,Desktop,Electronics,6,239,0,0,0
+50985,1192,2026-04-05,Direct,Desktop,Beauty,4,262,0,0,0
+50986,1205,2026-04-06,Organic Search,Desktop,Home,2,285,1,0,0
+50987,1218,2026-04-07,Email,Desktop,Electronics,9,308,0,0,0
+50988,1231,2026-04-08,Social,Desktop,Beauty,7,331,1,1,292
+50989,1244,2026-04-09,Email,Desktop,Home,5,354,0,0,0
+50990,1257,2026-04-10,Social,Desktop,Fashion,3,377,0,0,0
+50991,1270,2026-04-11,Paid Ads,Tablet,Electronics,1,400,1,1,70.5
+50992,1283,2026-04-12,Direct,Tablet,Beauty,8,423,0,0,0
+50993,1296,2026-04-13,Organic Search,Tablet,Home,6,46,0,0,0
+50994,1309,2026-04-14,Email,Tablet,Fashion,4,69,0,0,0
+50995,1322,2026-04-15,Social,Tablet,Electronics,2,92,1,0,0
+50996,1335,2026-04-16,Paid Ads,Tablet,Beauty,9,115,1,0,0
+50997,1348,2026-04-17,Direct,Tablet,Home,7,138,0,0,0
+50998,1361,2026-04-18,Organic Search,Tablet,Fashion,5,161,0,0,0
+50999,1374,2026-04-19,Email,Tablet,Electronics,3,184,0,0,0
+51000,1387,2026-04-20,Social,Mobile,Beauty,1,207,0,0,0
