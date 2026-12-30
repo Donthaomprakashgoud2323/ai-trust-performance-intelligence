@@ -1,5 +1,9 @@
 # 1. AI Trust & Performance Intelligence
 
+![AI Trust dashboard concept](images/ai-trust-dashboard.svg)
+
+*Illustrative design preview only. This is not a Power BI screenshot, and the displayed KPI values are placeholders.*
+
 **Business question:** How do AI models compare on answer quality, hallucination labels, user satisfaction, response speed and cost?
 
 **Dataset:** 500 simulated AI interactions: [download CSV](../../data/AI_Interactions_500_Simulated.csv).
