@@ -1,21 +1,15 @@
-# Omprakash | AI Product Analyst Portfolio
+# AI Product Analyst Portfolio
 
-Three reproducible analytics case studies using synthetic data. These projects demonstrate SQL, Python, product KPI analysis, and Power BI planning.
+This portfolio focuses on practical analysis using **Excel, SQL and Power BI**. Python scripts have intentionally been removed to keep the work aligned with the current beginner skill level.
 
 ## Projects
-1. [AI Trust & Performance](01_ai_trust/README.md): accuracy, hallucination labels, satisfaction, latency and cost.
-2. [E-commerce Product Analytics](02_ecommerce/README.md): funnel, conversion, acquisition channel and revenue.
-3. [User Behaviour & Product Growth](03_user_behavior/README.md): feature adoption, engagement and A/B testing.
+1. [AI Trust & Performance](01_ai_trust/README.md): monitor AI answer quality, user ratings, hallucination labels, response time and cost. Dataset: [500 synthetic interactions](../data/AI_Interactions_500_Simulated.csv).
+2. [E-commerce Product Analytics](02_ecommerce/README.md): analyse sessions, purchase conversion, revenue, devices and acquisition channels. Dataset: [e-commerce sessions](02_ecommerce/data/ecommerce_sessions.csv).
+3. [User Behaviour & Product Growth](03_user_behavior/README.md): analyse feature usage, engagement and an illustrative A/B test. Dataset: [product events](03_user_behavior/data/product_events.csv).
 
-## Important data note
-All datasets are simulated for portfolio practice. They are not real company or customer records. The CSV datasets are in the downloadable portfolio ZIP shared with the project owner; place each CSV in the matching project's `data/` folder before running its analysis script.
+## Tools
+- Excel: filters, PivotTables, charts and data checks.
+- SQL: SELECT, WHERE, GROUP BY, JOIN, CASE and CTE.
+- Power BI: Power Query, relationships, DAX measures, KPI cards, charts and slicers.
 
-## Run
-```bash
-pip install -r requirements.txt
-python 01_ai_trust/analyze.py
-python 02_ecommerce/analyze.py
-python 03_user_behavior/analyze.py
-```
-
-SQL files use PostgreSQL. Each project README includes KPI definitions, DAX examples and decision guidance.
+All datasets are synthetic and must be identified as simulated in interviews and on the resume. The Power BI files are build instructions and measures, not finished PBIX files.
