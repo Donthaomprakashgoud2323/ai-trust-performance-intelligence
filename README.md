@@ -31,6 +31,10 @@ A beginner-friendly AI product analytics portfolio built with **Excel, SQL and P
 - **Power BI:** Power Query, DAX measures, KPI cards, charts and slicers.
 - **Product analytics:** conversion, engagement, satisfaction, quality, latency, cost and experiment interpretation.
 
+## Power BI Desktop build instructions
+
+Follow the [complete Power BI Desktop build order](docs/POWER_BI_DESKTOP_BUILD_ORDER.md) to create all three reports. It includes import steps, Power Query data types, DAX measures, exact visual field assignments, page layouts, slicers, validation checks and save-file names.
+
 ## Start here
 1. Open the project README.
 2. Download its CSV dataset.
