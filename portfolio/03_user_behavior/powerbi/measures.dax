@@ -1,0 +1,6 @@
+Total Events = COUNTROWS(product_events)
+Active Users = CALCULATE(DISTINCTCOUNT(product_events[user_id]), product_events[active_day_flag] = 1)
+Unique Users = DISTINCTCOUNT(product_events[user_id])
+Events Per User = DIVIDE([Total Events], [Unique Users])
+Key Action Rate = AVERAGE(product_events[key_action_completed])
+Average Session Minutes = AVERAGE(product_events[session_minutes])
