@@ -1,5 +1,9 @@
 # 2. E-commerce Product Analytics
 
+![E-commerce dashboard concept](images/ecommerce-dashboard.svg)
+
+*Illustrative design preview only. This is not a Power BI screenshot, and the displayed KPI values are placeholders.*
+
 **Business question:** Where do sessions convert, and which acquisition channels and devices contribute to orders and revenue?
 
 **Dataset:** 1,000 simulated website sessions in `data/ecommerce_sessions.csv`.
